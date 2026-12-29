@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "OverPrompter — Transparent Teleprompter",
+  "short_name": "OverPrompter",
+  "version": "1.1.0",
+  "description": "Transparent teleprompter over any website plus an always-on-top floating window. Read your script while you record or present.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["https://api.gumroad.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "OverPrompter",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "toggle-overlay": {
+      "suggested_key": {
+        "default": "Alt+Shift+L",
+        "mac": "Alt+Shift+L"
+      },
+      "description": "Show or hide the transparent overlay on the current tab"
+    },
+    "open-studio": {
+      "suggested_key": {
+        "default": "Alt+Shift+O",
+        "mac": "Alt+Shift+O"
+      },
+      "description": "Open OverPrompter Studio (always-on-top controller)"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["overlay.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

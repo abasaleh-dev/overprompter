@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OverPrompter</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="popup">
+  <main class="app app-popup">
+    <header class="top">
+      <div class="brand-row">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <path d="M6 9.2h9.5M6 14h12M6 18.8h7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M17.2 10.4v7.2l6-3.6z" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-name">Over<b>Prompter</b></div>
+          <div class="brand-sub">Transparent teleprompter for any screen</div>
+        </div>
+      </div>
+      <span class="pill" title="Uses Chrome's Document Picture-in-Picture for the always-on-top window">
+        <span class="pill-dot"></span>Chrome 116+
+      </span>
+    </header>
+
+    <div id="notice" class="notice" role="alert"></div>
+
+    <section class="card" aria-labelledby="script-label">
+      <div class="section-head">
+        <label class="label" id="script-label" for="script">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/>
+            <path d="M8 9h8M8 13h8M8 17h5"/>
+          </svg>
+          Your script
+        </label>
+        <span class="meta" id="scriptMeta">0 words · 0s</span>
+      </div>
+      <textarea id="script" class="script-input" spellcheck="true" placeholder="Paste your script here… Separate paragraphs with a blank line. Use [BRACKETED PLACEHOLDERS] for details you swap per application."></textarea>
+    </section>
+
+    <div class="quick-grid">
+      <div class="mini-stat">
+        <div class="mini-stat-copy">
+          <span class="mini-stat-label">Speed</span>
+          <span class="mini-stat-val"><span id="wpmVal">150</span><small>wpm</small></span>
+        </div>
+        <div class="stepper" role="group" aria-label="Reading speed">
+          <button id="wpmMinus" type="button" aria-label="Slow down by 10 words per minute" title="Slow down">−</button>
+          <button id="wpmPlus" type="button" aria-label="Speed up by 10 words per minute" title="Speed up">+</button>
+        </div>
+      </div>
+      <div class="mini-stat">
+        <div class="mini-stat-copy">
+          <span class="mini-stat-label">Text size</span>
+          <span class="mini-stat-val"><span id="fontVal">44</span><small>px</small></span>
+        </div>
+        <div class="stepper" role="group" aria-label="Text size">
+          <button id="fontMinus" type="button" aria-label="Smaller text" title="Smaller text">−</button>
+          <button id="fontPlus" type="button" aria-label="Larger text" title="Larger text">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="launch-stack">
+      <button id="toggleOverlay" class="btn btn-primary btn-block" type="button" disabled>
+        <span class="btn-spinner" aria-hidden="true"></span>
+        <span class="btn-icon" id="overlayIcon" aria-hidden="true"></span>
+        <span class="btn-label" id="overlayLabel">Checking this page…</span>
+      </button>
+
+      <button id="openStudio" class="launch-float" type="button">
+        <span class="launch-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.8" y="4.5" width="18.4" height="13.5" rx="2.6"/>
+            <rect x="12.2" y="10.5" width="7" height="5.8" rx="1.3" fill="currentColor" stroke="none"/>
+            <path d="M8 21h5"/>
+          </svg>
+        </span>
+        <span class="launch-copy">
+          <span class="launch-title">Always-on-top floating window</span>
+          <span class="launch-sub">Opens Studio — click Start floating overlay there</span>
+        </span>
+        <svg class="launch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 6l6 6-6 6"/>
+        </svg>
+      </button>
+
+      <button id="openPractice" class="launch-float" type="button">
+        <span class="launch-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="6 4 20 12 6 20 6 4"/>
+          </svg>
+        </span>
+        <span class="launch-copy">
+          <span class="launch-title">Practice Stage (Playground)</span>
+          <span class="launch-sub">Rehearse slides, interviews &amp; camera eye-line offline</span>
+        </span>
+        <svg class="launch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 6l6 6-6 6"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="libraryRoot"></div>
+
+    <div id="licenseRoot"></div>
+
+    <p class="tip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3l1.9 4.8L19 9.7l-4.1 3.1L16 18l-4-2.7L8 18l1.1-5.2L5 9.7l5.1-1.9z"/>
+      </svg>
+      <span><b>Tip:</b> recording a tab or window? Use the transparent overlay here. Reading across desktop apps or on a call? Use the floating window. Press <span class="kbd">Space</span> to play or pause, <span class="kbd">R</span> to retake with a 3-second countdown, and click the camera button for Webcam-Snap.</span>
+    </p>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="license.js"></script>
+  <script src="license-ui.js"></script>
+  <script src="library.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OverPrompter Studio</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body class="studio-body">
+  <main class="app app-studio">
+    <header class="top">
+      <div class="brand-row">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <path d="M6 9.2h9.5M6 14h12M6 18.8h7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M17.2 10.4v7.2l6-3.6z" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-name">Over<b>Prompter</b> <span class="studio-word">Studio</span></div>
+          <div class="brand-sub">Always-on-top controller</div>
+        </div>
+      </div>
+      <span class="pill plan-pill" id="planPill" title="Current plan">Free</span>
+    </header>
+
+    <div id="notice" class="notice" role="alert"></div>
+
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-top">
+        <div class="hero-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.8" y="4.5" width="18.4" height="13.5" rx="2.6"/>
+            <rect x="12.2" y="10.5" width="7" height="5.8" rx="1.3" fill="currentColor" stroke="none"/>
+            <path d="M8 21h5"/>
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <h1 class="hero-title" id="heroTitle">Float above every app</h1>
+          <p class="hero-text">Keep your script on top of any recorder, call, or slide deck while you present or record.</p>
+        </div>
+      </div>
+
+      <button id="pipToggle" class="btn btn-primary btn-block hero-btn" type="button">
+        <span class="btn-spinner" aria-hidden="true"></span>
+        <span class="btn-icon" id="pipIcon" aria-hidden="true"></span>
+        <span class="btn-label" id="pipLabel">Start floating overlay</span>
+      </button>
+
+      <div class="status-line hero-status">
+        <span class="status-dot" id="pipDot"></span>
+        <span id="pipStatus">Ready — floats above other apps</span>
+      </div>
+
+      <button id="openPractice" class="btn btn-secondary btn-block" type="button" style="margin-top:10px">
+        Open Practice Stage (Playground)
+      </button>
+    </section>
+
+    <section class="card script-card" aria-labelledby="script-label">
+      <div class="section-head">
+        <label class="label" id="script-label" for="script">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/>
+            <path d="M8 9h8M8 13h8M8 17h5"/>
+          </svg>
+          Your script
+        </label>
+        <span class="meta" id="scriptMeta">0 words · 0s</span>
+      </div>
+      <textarea id="script" class="script-input" spellcheck="true" placeholder="Paste your script here… Separate paragraphs with a blank line for spacing. Use [BRACKETED PLACEHOLDERS] for details you swap per application."></textarea>
+    </section>
+
+    <div id="libraryRoot"></div>
+
+    <section class="card" aria-labelledby="mode-label">
+      <div class="section-head">
+        <h2 class="label" id="mode-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="5" width="17" height="14" rx="2.4"/>
+            <path d="M8 10h8M8 14h5"/>
+          </svg>
+          Presentation mode
+        </h2>
+        <span class="meta">Live interviews</span>
+      </div>
+      <div class="segmented" role="group" aria-label="Presentation mode">
+        <button type="button" class="seg-btn is-active" id="modeScrollBtn" aria-pressed="true">Scroll mode</button>
+        <button type="button" class="seg-btn" id="modeCardsBtn" aria-pressed="false">Cue Cards mode <span class="pro-tag">PRO</span></button>
+      </div>
+      <p class="card-hint" id="modeHint">Scroll mode reads your script top to bottom like a teleprompter.</p>
+
+      <div id="cardsGate" class="pro-gate" hidden>
+        <div class="pro-gate-title">Cue Cards mode is a Pro feature</div>
+        <p class="pro-gate-text">Create 5–10 short Q&amp;A talking points (e.g. “Tell me about yourself”, “STAR Story 1”, “Questions for them”) and jump between them with one key during a live interview.</p>
+        <button type="button" class="btn btn-secondary btn-sm" id="cardsUnlockBtn">Unlock Pro</button>
+      </div>
+
+      <div id="cardsEditor" class="cards-editor" hidden>
+        <div class="cards-editor-head">
+          <span class="meta" id="cardsCount">0 / 10 cards</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="addCardBtn">+ Add card</button>
+        </div>
+        <div id="cardsList" class="cards-list"></div>
+        <p class="card-hint">In Cue Cards mode the overlay shows a pill tab for every card. Press <span class="kbd">Alt</span>+<span class="kbd">1</span>–<span class="kbd">9</span> (or <span class="kbd">←</span> <span class="kbd">→</span>) to jump between talking points.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="pace-label" id="paceCard">
+      <div class="section-head">
+        <h2 class="label" id="pace-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"/>
+            <path d="M12 9v4l2.6 1.8M9 2.5h6"/>
+          </svg>
+          Target-time auto-pacer <span class="pro-tag" id="paceProTag">PRO</span>
+        </h2>
+        <span class="meta" id="paceMeta">Pro</span>
+      </div>
+      <div class="target-row">
+        <div class="target-chips" role="group" aria-label="Target duration">
+          <button type="button" class="chip" data-target="60">1:00</button>
+          <button type="button" class="chip" data-target="120">2:00</button>
+          <button type="button" class="chip" data-target="180">3:00</button>
+          <button type="button" class="chip" data-target="0">Off</button>
+        </div>
+        <div class="target-custom">
+          <input id="paceCustom" class="text-input target-input" type="text" placeholder="2:30" maxlength="8" inputmode="numeric" aria-label="Custom target time (m:ss or seconds)">
+          <button type="button" class="btn btn-secondary btn-sm" id="paceApply">Set</button>
+        </div>
+      </div>
+      <p class="card-hint" id="paceOut">Pick 1:00, 2:00, 3:00 or a custom time — WPM is set automatically so you finish right on time.</p>
+    </section>
+
+    <section class="card" aria-labelledby="voice-label" id="voiceCard">
+      <div class="section-head">
+        <h2 class="label" id="voice-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="3" width="6" height="11" rx="3"/>
+            <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7"/>
+          </svg>
+          Voice-Pause scrolling <span class="pro-tag" id="voiceProTag">PRO</span>
+        </h2>
+        <button type="button" class="chip chip-toggle" id="voiceToggle" aria-pressed="false"><span class="dot" id="voiceDot"></span><span id="voiceToggleLabel">Off</span></button>
+      </div>
+      <p class="card-hint">Smart auto-scroll: the script moves only while you speak, pauses after about half a second of silence when you breathe or ad-lib, and resumes the instant you talk again.</p>
+      <label class="field voice-sens" id="voiceSensField">
+        <span class="field-top"><span>Sensitivity</span><output id="voiceSensOut">60%</output></span>
+        <input class="range" id="voiceSensRange" type="range" min="0" max="100" step="1" aria-label="Voice sensitivity">
+      </label>
+      <p class="privacy-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+        <span><b>Private by design:</b> microphone audio is analyzed in real time on this device only — nothing is recorded, stored, or uploaded. Toggle Voice-Pause in the overlay or floating window to grant mic access.</span>
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="settings-label">
+      <div class="section-head">
+        <h2 class="label" id="settings-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h9M18 7h2M4 17h2M11 17h9M4 12h5M14 12h6"/>
+            <circle cx="15.5" cy="7" r="2.2"/><circle cx="8.5" cy="17" r="2.2"/><circle cx="11.5" cy="12" r="2.2"/>
+          </svg>
+          Appearance &amp; pace
+        </h2>
+        <span class="meta">Saved automatically</span>
+      </div>
+
+      <div class="settings-grid">
+        <label class="field">
+          <span class="field-top"><span>Reading speed</span><output id="wpmOut">150 wpm</output></span>
+          <input class="range" id="wpmRange" data-setting="wpm" type="range" min="60" max="320" step="5" aria-label="Reading speed in words per minute">
+        </label>
+        <label class="field">
+          <span class="field-top"><span>Text size</span><output id="fontOut">44px</output></span>
+          <input class="range" id="fontRange" data-setting="fontSize" type="range" min="20" max="96" step="1" aria-label="Text size in pixels">
+        </label>
+        <label class="field">
+          <span class="field-top"><span>Background</span><output id="bgOut">30%</output></span>
+          <input class="range" id="bgRange" data-setting="bgOpacity" type="range" min="0" max="100" step="1" aria-label="Background opacity">
+        </label>
+        <label class="field">
+          <span class="field-top"><span>Read line</span><output id="guideOut">34%</output></span>
+          <input class="range" id="guideRange" data-setting="guide" type="range" min="20" max="60" step="1" aria-label="Read line height">
+        </label>
+      </div>
+
+      <div class="chips">
+        <button type="button" class="chip" id="snapBtn" aria-pressed="false" title="High-contrast strip locked at the top-centre of the page, right under your webcam"><span class="dot"></span><span id="snapLabel">Webcam-Snap</span></button>
+        <button type="button" class="chip" id="mirrorXBtn" aria-pressed="false"><span class="dot"></span>Mirror ↔</button>
+        <button type="button" class="chip" id="mirrorYBtn" aria-pressed="false"><span class="dot"></span>Mirror ↕</button>
+        <button type="button" class="chip" id="alignBtn"><span id="alignLabel">Align: Center</span></button>
+        <button type="button" class="chip" id="autoHideBtn" aria-pressed="true"><span class="dot"></span><span id="autoHideLabel">Auto-hide controls</span></button>
+      </div>
+    </section>
+
+    <div id="licenseRoot"></div>
+
+    <section class="card tips-card" aria-label="Recording tips">
+      <div class="tip-row">
+        <span class="tip-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+            <path d="M3 9h18"/>
+          </svg>
+        </span>
+        <p><b>On a call or sharing one window?</b> Use the <b>transparent overlay</b> from the toolbar popup. If you record that tab or your whole screen, the overlay is captured too — use camera-only recordings or share another single window to keep the script out.</p>
+      </div>
+      <div class="tip-row">
+        <span class="tip-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="4" width="19" height="13" rx="2.2"/>
+            <path d="M8 21h8M12 17v4"/>
+          </svg>
+        </span>
+        <p><b>Reading across apps or recording camera-only?</b> Use the floating window above. Keep this Studio window open — closing Studio closes the floating overlay.</p>
+      </div>
+    </section>
+
+    <p class="tip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3l1.9 4.8L19 9.7l-4.1 3.1L16 18l-4-2.7L8 18l1.1-5.2L5 9.7l5.1-1.9z"/>
+      </svg>
+      <span><b>Shortcuts in the overlay:</b> <span class="kbd">Space</span> play/pause · <span class="kbd">R</span> retake with 3s countdown · <span class="kbd">↑</span> <span class="kbd">↓</span> speed · <span class="kbd">+</span> <span class="kbd">−</span> text size · <span class="kbd">M</span> mirror · <span class="kbd">T</span> tune · <span class="kbd">Alt</span>+<span class="kbd">1</span>–<span class="kbd">9</span> cue cards · <span class="kbd">Esc</span> close. The floating window must be focused to receive keys.</span>
+    </p>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="license.js"></script>
+  <script src="prompter.js"></script>
+  <script src="pip.js"></script>
+  <script src="license-ui.js"></script>
+  <script src="library.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Tutorial & demo video binaries (kept locally; chapters & README remain tracked)
+tutorial/*.mp4
+tutorial/*.webm
+*.mp4
+*.webm
+*.wav
+*.mp3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

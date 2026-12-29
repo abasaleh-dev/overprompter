@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "job-intro",
+      "title": "2-Minute Job Application Intro",
+      "description": "A friendly, confident introduction for a video application or recruiter intro. Fill in the brackets, aim for about two minutes.",
+      "pro": false,
+      "durationSeconds": 120,
+      "body": "Hi, I'm [YOUR NAME], and I'm applying for the [ROLE TITLE] role at [COMPANY NAME]. Thank you for the chance to introduce myself. I'll keep this to two minutes and cover three things: who I am, what I've done, and why this role.\n\nFor the past [NUMBER] years I've worked as a [CURRENT ROLE], where I focus on [CORE SKILL]. At [CURRENT OR LAST COMPANY], I [KEY ACCOMPLISHMENT WITH A NUMBER]. That experience taught me how to [LESSON LEARNED] while keeping [IMPORTANT VALUE] front and center.\n\nWhat draws me to [COMPANY NAME] is [REASON YOU ARE EXCITED ABOUT THE COMPANY]. I've followed your work on [PROJECT OR PRODUCT], and I want to help your team [SPECIFIC GOAL OR OUTCOME]. I think my background in [SKILL ONE] and [SKILL TWO] would let me contribute quickly.\n\nOne example I'm proud of: at [PREVIOUS COMPANY OR PROJECT], I faced [SITUATION AND CHALLENGE]. I [ACTION YOU TOOK], and as a result we [MEASURABLE RESULT]. It showed me that [TAKEAWAY], something I would bring to this role every day.\n\nOutside of work, I enjoy [INTEREST OR HOBBY], which keeps me [HOW IT HELPS YOU AT WORK].\n\nIf you'd like to go deeper, I've attached [PORTFOLIO, RESUME OR WORK SAMPLES] with more detail on [RELEVANT PROJECT]. I'd welcome the chance to walk you through how I'd approach [FIRST PRIORITY FOR THE ROLE] in my first ninety days.\n\nI'm excited about the opportunity to [WHAT YOU WANT TO ACHIEVE IN THE ROLE] and to grow with [COMPANY NAME]. Thank you for your time and consideration. I look forward to speaking with you soon."
+    },
+    {
+      "id": "product-demo",
+      "title": "60-Second Product Demo",
+      "description": "Outcome-first walkthrough that hooks viewers in 10 seconds, shows the end result first, and ends with a low-friction next step.",
+      "pro": false,
+      "durationSeconds": 60,
+      "body": "Hi [VIEWER NAME], most [TARGET AUDIENCE] tell us that [PAINFUL MANUAL TASK] eats up hours every single week.\n\nThat's exactly why we built [PRODUCT NAME]. It helps you [MAIN OUTCOME] in [TIMEFRAME] without [COMMON FRUSTRATION].\n\nInstead of walking through every setting, let me show you the finished result first. Here on screen is [FINAL RESULT OR DELIVERABLE], generated automatically.\n\nGetting here takes just two quick steps. First, [STEP ONE]. Second, [STEP TWO]. Notice how it completely skips [MANUAL STEP ELIMINATED] and keeps everything synced.\n\nTeams like [CUSTOMER OR USE CASE] are using this to [MEASURABLE BENEFIT].\n\nIf you want to try it with your own workflow, click the link below to [LOW-FRICTION CTA]. Let me know what you think — thanks for watching!"
+    },
+    {
+      "id": "upwork-pitch",
+      "title": "Upwork / Freelance Proposal Pitch",
+      "description": "A short video pitch that proves you read the brief, explains your plan, and asks for the next step.",
+      "pro": true,
+      "durationSeconds": 120,
+      "body": "Hi [CLIENT NAME], thanks for posting the [PROJECT TITLE] job. I'm [YOUR NAME], a [YOUR ROLE] with [NUMBER] years of experience helping [TYPE OF CLIENT] achieve [OUTCOME]. I'll keep this short and focus on your project.\n\nAfter reading your brief, I understand the core challenge: [CLIENT'S PROBLEM IN ONE SENTENCE]. The goal is to [DESIRED RESULT] within [TIMEFRAME OR BUDGET]. I've solved similar problems before. For example, I helped [SIMILAR CLIENT OR PROJECT] [RESULT WITH A NUMBER], and I can bring the same approach to your project.\n\nHere's how I'd tackle it. First, [STEP ONE]. Next, [STEP TWO]. Finally, [STEP THREE], so you end up with [FINAL DELIVERABLE]. I'll keep you updated at every stage and make sure you can review progress before anything goes live.\n\nYou'll get [DELIVERABLES], delivered in [TIMEFRAME], with [SUPPORT OR REVISIONS INCLUDED]. My rate for this scope is [YOUR PRICE OR HOURLY RATE], and I'm happy to jump on a quick call to confirm the details.\n\nWhy work with me: [RELEVANT TOOL OR SPECIALTY], plus [NUMBER] similar projects in [INDUSTRY]. You won't need to hand-hold me through the basics. If anything in the brief changes, tell me and I'll adjust the plan before we start.\n\nRecent feedback from clients: [SHORT TESTIMONIAL OR RESULT]. I communicate clearly, hit deadlines, and treat your project like my own.\n\nI'd love to start with [SMALL NEXT STEP, SUCH AS A QUICK CALL OR A SHORT AUDIT]. Thank you for your time. I'm ready to help you [CLIENT'S BIG GOAL]."
+    },
+    {
+      "id": "founder-profile",
+      "title": "Founder / Freelancer Profile Intro",
+      "description": "A crisp personal introduction for your website, LinkedIn, community profile or intro video: who you help, what you built and how to work with you.",
+      "pro": true,
+      "durationSeconds": 120,
+      "body": "Hi, I'm [YOUR NAME], [FOUNDER OR FREELANCER] and the person behind [COMPANY OR BRAND NAME]. In one sentence: I help [TARGET AUDIENCE] [MAIN OUTCOME] through [YOUR OFFERING]. I've spent the last [NUMBER] years doing [TYPE OF WORK], and I care most about [CORE VALUE].\n\nBefore starting [COMPANY OR BRAND NAME], I worked as [PREVIOUS ROLE] at [PREVIOUS COMPANY], where I learned [KEY LESSON]. I kept noticing that [CUSTOMER PAIN POINT], so I decided to build [WHAT YOU BUILT] to solve it.\n\nToday, we [WHAT YOUR BUSINESS DOES]. Our customers include [IDEAL CUSTOMER TYPE], and we've helped them [RESULT OR MILESTONE WITH A NUMBER]. What makes us different is [UNIQUE DIFFERENTIATOR]. We [PROOF POINT, SUCH AS YOUR PROCESS OR GUARANTEE].\n\nRight now, I'm working on [CURRENT FOCUS OR PROJECT] and I'm looking for [WHAT YOU ARE LOOKING FOR: CLIENTS, PARTNERS, FEEDBACK OR INVESTORS]. If that sounds relevant, the best way to work with me is [HOW TO ENGAGE: BOOK A CALL, VISIT A LINK OR REPLY HERE].\n\nOutside of work, you'll usually find me [INTEREST OR COMMUNITY ROLE]. I believe [SHORT PERSONAL VALUE OR MISSION].\n\nIf you'd like a deeper look, [PORTFOLIO, WEBSITE OR CASE STUDY] has examples of recent work. I'm always open to a quick conversation about [TOPIC YOU CARE ABOUT].\n\nThanks for watching. If you're working on [RELEVANT PROBLEM], let's talk. I'd love to hear what you're building and how we can help each other."
+    },
+    {
+      "id": "sales-outreach",
+      "title": "Personalized Sales / Agency Pitch",
+      "description": "Pattern-interrupt 60-second outbound video: quick visual teardown, concrete fix, social proof, and a zero-pressure CTA.",
+      "pro": true,
+      "durationSeconds": 60,
+      "body": "Hey [PROSPECT NAME], I noticed [COMPANY NAME] is [RECENT TRIGGER OR INITIATIVE], so I recorded this quick sixty-second video instead of sending a long cold email.\n\nI was looking at your [WEBSITE, FUNNEL OR WORKFLOW] and spotted one quick opportunity that might be costing you [LEADS, TIME OR REVENUE]: right around [SPECIFIC ISSUE YOU SPOTTED].\n\nUsually when teams handle it this way, [CONSEQUENCE OR BOTTLENECK]. What we just did for [SIMILAR CLIENT OR PEER] was [SIMPLE FIX OR APPROACH], which helped them [MEASURABLE RESULT] in [TIMEFRAME].\n\nWe actually put together a short [CHECKLIST, AUDIT OR TEMPLATE] showing the exact three steps for [TARGET INDUSTRY].\n\nNo pressure at all — if you'd like me to send that over or walk through how it applies to [COMPANY NAME], just reply with \"send it\" or grab ten minutes on the link below. Thanks, [PROSPECT NAME]!"
+    },
+    {
+      "id": "youtube-course-intro",
+      "title": "YouTube / Course Video Hook & Outline",
+      "description": "High-retention opening hook, credibility drop, open loop, and structured teaching flow for camera-only or screen tutorials.",
+      "pro": true,
+      "durationSeconds": 120,
+      "body": "If you are still trying to [MAIN GOAL] by [OUTDATED OR SLOW METHOD], you are spending way more time than you need to. In the next [DURATION], I'm going to show you the exact system for [DESIRED RESULT] — step by step.\n\nI'm [YOUR NAME], and I've tested this across [NUMBER AND CONTEXT, E.G. 50 PROJECTS] so you can skip the trial and error. Most people get step two wrong, which is why [COMMON MISTAKE OR FRUSTRATION]. Stick around for that part because it makes all the difference.\n\nHere is what we're covering today. First, [POINT ONE — THE FOUNDATION]. Second, [POINT TWO — THE CORE WORKFLOW]. And third, [POINT THREE — THE PRO SHORTCUT] that cuts your time in half.\n\nLet's start with [POINT ONE — THE FOUNDATION]. The biggest mistake I see beginners make is [BEGINNER MISTAKE]. Instead, start by [BETTER FIRST ACTION] so you immediately get [QUICK WIN].\n\nNext is [POINT TWO — THE CORE WORKFLOW]. Once your setup is ready, [KEY ACTION STEP] and watch how [VISIBLE PROOF OR RESULT].\n\nFinally, [POINT THREE — THE PRO SHORTCUT]. If you combine this with [BONUS TIP OR TOOL], you'll consistently hit [END OUTCOME] without burning out.\n\nIf this saved you time, hit like and subscribe for more practical walkthroughs on [CHANNEL TOPIC]. Drop a comment with [ENGAGEMENT QUESTION], and I'll see you in the next video!"
+    }
+  ]
+}

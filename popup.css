@@ -1,0 +1,45 @@
+/* Popup-only layout tweaks. Shared styles live in app.css. */
+
+body.popup {
+  width: 400px;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.app-popup {
+  padding: 13px 14px 12px;
+  gap: 10px;
+}
+
+.launch-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.popup .script-input {
+  min-height: 140px;
+  max-height: 260px;
+}
+
+.popup .btn-primary {
+  height: 44px;
+  font-size: 13.5px;
+}
+
+.popup .notice {
+  margin-top: -2px;
+}
+
+.popup .btn-sm {
+  height: 34px;
+  font-size: 12px;
+}
+
+.popup .lib-template {
+  padding: 7px 9px 7px 10px;
+}
+
+.popup .lib-fill-list {
+  max-height: 190px;
+}
