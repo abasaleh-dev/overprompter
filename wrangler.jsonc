@@ -1,0 +1,13 @@
+{
+  "name": "overprompter-site",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./site"
+  },
+  "routes": [
+    {
+      "pattern": "teleprompter.ripplestudio.tech",
+      "custom_domain": true
+    }
+  ]
+}
