@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — OverPrompter</title>
+  <link rel="icon" type="image/png" href="/media/icon128.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2.5 font-bold text-lg text-slate-900">
+        <img src="/media/icon128.png" alt="OverPrompter" class="w-7 h-7 rounded-lg" />
+        <span>OverPrompter</span>
+      </a>
+      <a href="/" class="text-sm font-medium text-indigo-600 hover:text-indigo-700">&larr; Back to home</a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <article class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-10 shadow-sm space-y-6">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-widest text-indigo-600">Privacy Policy</p>
+        <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900">OverPrompter Privacy Policy</h1>
+        <p class="mt-2 text-sm text-slate-500">Last updated: December 29, 2026</p>
+      </div>
+
+      <p class="text-slate-700 leading-relaxed">
+        OverPrompter does not collect, sell, or share personal data for advertising or analytics, and operates with no backend servers or user accounts. Your teleprompter scripts, saved script library, interview cue cards, display settings, and window positions are stored strictly on your own device using Chrome's <code>chrome.storage.local</code>.
+      </p>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">1. Pro License Verification (Gumroad)</h2>
+        <p class="text-slate-700 leading-relaxed">
+          If you choose to activate an OverPrompter Pro license, the extension sends the license key you enter, together with the public OverPrompter Gumroad product ID and an activation-counter flag, to Gumroad's license verification API (<code>https://api.gumroad.com/v2/licenses/verify</code>). Gumroad returns license validity, activation count, and the buyer email, which is stored locally and shown masked inside the extension. If you never activate a Pro key, OverPrompter makes zero network requests.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">2. Optional Microphone &amp; Camera Access</h2>
+        <p class="text-slate-700 leading-relaxed">
+          <strong>Voice-Pause (Pro)</strong> requests microphone access only when you explicitly turn it on. Audio loudness is analyzed locally in memory using the Web Audio API — it is never recorded, stored, or transmitted — and the microphone is released immediately when Voice-Pause is turned off or the overlay closes.
+        </p>
+        <p class="text-slate-700 leading-relaxed">
+          <strong>Practice Stage Camera Mirror (Free)</strong> and <strong>Practice Stage Record &amp; Instant Playback (Pro)</strong> request camera/microphone access only when you click those buttons. Previews and local practice recordings stay strictly in browser memory (plus any <code>.webm</code> file you choose to download locally) and are never uploaded anywhere.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">3. Chrome Extension Permissions</h2>
+        <ul class="list-disc pl-5 text-slate-700 space-y-1.5 leading-relaxed">
+          <li><code>activeTab</code> and <code>scripting</code> — used solely to display or hide the teleprompter overlay in the active tab after you click the extension icon or press <code>Alt+Shift+L</code>.</li>
+          <li><code>storage</code> — used solely to persist your scripts, cue cards, display settings, and license state locally on your device.</li>
+          <li><code>https://api.gumroad.com/*</code> — used solely to verify an optional Pro license key with Gumroad.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">4. Contact</h2>
+        <p class="text-slate-700 leading-relaxed">
+          Questions about privacy or license resets? Email us at <a href="mailto:s.amerraza@gmail.com" class="text-indigo-600 font-medium hover:underline">s.amerraza@gmail.com</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

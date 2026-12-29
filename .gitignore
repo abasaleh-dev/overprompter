@@ -1,6 +1,7 @@
 # Tutorial & demo video binaries (kept locally; chapters & README remain tracked)
 tutorial/*.mp4
 tutorial/*.webm
+site/media/*.mp4
 *.mp4
 *.webm
 *.wav
