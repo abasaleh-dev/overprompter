@@ -1,225 +1,229 @@
-# OverPrompter — Chrome Web Store listing kit
+# OverPrompter — Chrome Web Store & Gumroad Launch Kit
 
-Ready-to-paste copy for the Chrome Web Store Developer Dashboard, plus the assets and answers that give it the best chance of being featured ("picked"). OverPrompter is positioned as a **general-purpose transparent teleprompter** for any recorder, call, or presentation — Loom, Zoom, Google Meet, Microsoft Teams, OBS, Riverside, Tella, and anything else on your desktop.
+Ready-to-paste, SEO-optimized copy for **both** the **Chrome Web Store Developer Dashboard** and your **Gumroad Pro Product Page** (`https://technojet.gumroad.com/l/OverPrompterPro`). Updated for **v1.1** including the **Built-In Practice Stage**, **Pro Record & Instant Playback**, **6 Starter Templates**, **25px crisp defaults**, and **6 high-converting customer angles**.
 
 ---
 
-## 1. Store listing fields
+## PART 1: Chrome Web Store Listing
 
-### Name (max 45 characters)
+### 1. Name (max 45 characters)
 
 ```
 OverPrompter — Transparent Teleprompter
 ```
+*(39 characters — clean, searchable, trademark-safe)*
 
-39 characters.
+### 2. Short Description (max 132 characters)
 
-### Short description (max 132 characters)
-
-**TOP PICK — use this one:**
-
+**Top Pick (126 characters — SEO + emotional hook):**
 ```
-Look like you memorized it. A transparent teleprompter that floats over any site, recorder, or call you use.
+Stop freezing on camera. Transparent teleprompter, interview cue cards, voice-pause & offline practice stage for any call.
 ```
 
-108 characters (limit 132).
-
-Why it wins: the first five words are the outcome every creator, presenter, and seller wants, and "over any site, recorder, or call" instantly separates it from every in-tab teleprompter website and from single-platform tools.
-
-Alternative:
-
+**Alternative (118 characters):**
 ```
-Read your script without looking away from the camera. Transparent overlay + always-on-top window for any app.
+Look like you memorized it. Transparent teleprompter overlay, always-on-top window & practice stage for calls and videos.
 ```
 
-110 characters.
+### 3. Category & Language
+- **Category:** Productivity → Workflow & Planning
+- **Language:** English (United States)
 
-### Category
+### 4. Target SEO Keywords (naturally woven into the copy below)
+`transparent teleprompter`, `chrome teleprompter extension`, `always on top teleprompter`, `interview cue cards`, `voice activated teleprompter`, `webcam teleprompter`, `teleprompter for Zoom Google Meet Loom OBS`, `video pitch teleprompter`, `online tutor intro video`, `teleprompter practice stage`
 
-**Productivity** → Workflow & Planning (or **Tools** if you prefer).
-
-### Language
-
-English (United States)
-
----
-
-## 2. Detailed description (paste as plain text)
+### 5. Detailed Description (copy & paste into Chrome Web Store)
 
 ```
-Look like you memorized it — in one take.
+Stop freezing when the red light turns on. Look like you memorized it — in one take.
 
-You know your stuff. You just sound better when you're not squinting at a second monitor or alt-tabbing to your script. OverPrompter puts your words right in front of your eyes — over your slides, your demo, your call, or any page — so you can stop memorizing and start recording.
+You already know your craft. You just sound sharper, calmer, and more natural when your words sit right under your webcam instead of on a second monitor. OverPrompter puts a crystal-clear transparent teleprompter directly over any website, slide deck, or video call — plus an always-on-top floating window and a built-in offline Practice Stage so you can rehearse anytime.
 
-WHY OVERPROMPTER IS DIFFERENT
+No accounts. No subscriptions. 100% local and private.
 
-Most teleprompters are websites that live in one tab. The moment you switch to your recorder, your slides, or a demo, your script is gone. OverPrompter is a browser extension built for the way people actually present and record: a transparent overlay that sits on top of the page you are already using, plus an always-on-top floating window for everything else.
+WHO OVERPROMPTER IS BUILT FOR
 
-TWO MODES, ONE SCRIPT
+• Non-Native English Speakers & Global Remote Pros — Sound fluent, crisp, and confident on US/UK calls and interviews without searching for the right phrase under pressure.
+• Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling Cue Cards ("Too expensive", "Need to think", "Competitor X") one hotkey away — without paying $99/mo for an AI call bot.
+• Camera-Shy & Introverted Professionals — Eliminate awkward pauses and blanking out mid-sentence. Snap your script directly under your webcam and keep effortless eye contact.
+• Online Tutors & Coaches (Preply, iTalki, Cambly) — Nail your 1-minute or 2-minute tutor intro video with exact pacing so you rank higher and book more students.
+• Startup Founders & Podcast Guests — Deliver tight 2-minute investor updates, product demos, and podcast talking points in one clean take.
+• Solo Video Creators (Tech, Finance, Education) — Read dense scripts and exact numbers smoothly without robotic delivery or hours of jump-cut editing.
 
-1. Transparent page overlay — truly see-through
-Show a genuinely see-through teleprompter on top of any website. Background opacity goes all the way down to 0%, so the page stays fully visible behind your words. Drag it anywhere, resize it from the corner, and keep typing, clicking, and scrolling as usual — only the overlay's own shortcuts are captured. Perfect for live calls where you share a single window, camera-only recordings, webinars, and reading over slides or a demo.
+THREE WAYS TO USE OVERPROMPTER
 
-2. Always-on-top floating window — for every other app
-Open Studio once, click "Start floating overlay," and a compact teleprompter window floats above Zoom, Meet, PowerPoint, Figma, OBS — everything. Read across apps, present live, or record your whole desktop with your script hovering right where you need it. Keep Studio open while you use it.
+1. Transparent Page Overlay (Alt+Shift+L) — Truly see-through (0–100% opacity) over any website, slides, or browser call. Drag to position, resize from the corner, and keep clicking underneath.
+2. Always-On-Top Floating Window (Alt+Shift+O → Studio) — Powered by Chrome Document Picture-in-Picture (Chrome/Edge 116+). Floats cleanly above Zoom, Google Meet, Microsoft Teams, Loom, OBS, Riverside, PowerPoint, or Figma.
+3. Built-In Practice Stage (Playground) — Rehearse completely offline before opening any recorder or joining a real call. Switch between Presentation Deck, Live Interview, and Intro Practice scenes, with an optional local Camera Mirror to dial in your eye contact.
 
-WHERE YOUR SCRIPT SHOWS UP — GOOD TO KNOW
+FREE FEATURES (INCLUDED FOR EVERYONE)
 
-OverPrompter displays your script on your screen, so any recording that captures that screen includes it. Tab or window recordings of the page include the page overlay; camera-only recordings do not. Full-screen recordings include the floating window; tab or single-window captures of another window do not. Pick the capture mode that matches the way you work — for a script-free screen recording, record camera-only or capture the window you are presenting.
+• Transparent page overlay + always-on-top floating window
+• Built-In Practice Stage (Presentation Deck, Live Interview & Intro Practice scenes + live local Camera Mirror)
+• Webcam-Snap preset — 1 click locks a high-contrast strip right under your webcam lens
+• One-Key Retake (R) — jump straight to the top with a clean 3-2-1 countdown
+• 2 Free Starter Templates — 2-Minute Job Application Intro & 60-Second Product Demo
+• Comfortable 25px default typography (adjustable 20–96px), speed (60–320 WPM), background opacity (0–100%), read-line guide, horizontal/vertical mirror modes, and auto-hiding controls
+• Live word count and estimated read time
 
-FEATURES THAT KEEP YOU IN FLOW (FREE)
+OVERPROMPTER PRO ($14.99 ONE-TIME — LIFETIME LICENSE, NO SUBSCRIPTION)
 
-• Smooth, speed-based scrolling — set your pace in words per minute (60–320 WPM) and OverPrompter moves at the speed you actually speak.
-• Word count and read time — see how long your script takes before you hit record.
-• Webcam-Snap preset — one click turns the prompter into a narrow, high-contrast strip locked at the top centre of the screen, right under your webcam, so your eyes stay on the lens.
-• One-key retake — press R to jump back to the top and get a clean 3-2-1 countdown before scrolling starts again. Space still plays or pauses.
-• Starter template — load a fill-in-the-blank 2-Minute Job Application Intro and swap the [BRACKETED PLACEHOLDERS] for your details.
-• Truly transparent background — from 0% (just words) to 100% (solid card).
-• Auto-hiding controls — while you are reading, the toolbar fades away after two seconds; move your pointer over the overlay to bring it back.
-• Reading line — a subtle guide at the height you want your eyes to rest, adjustable from 20% to 60%.
-• Mirror modes — flip horizontally for beam-splitter glass, or vertically if that is your setup.
-• Text size and alignment — 20–96 px type with a dark text shadow for legibility over any page.
-• Keyboard-first control — Space to play or pause, R to retake, ↑/↓ for speed, +/− for text size, M for mirror, T for tuning, Esc to close.
-• One script everywhere — the popup, Studio, the page overlay, and the floating window share the same script and settings, saved automatically.
-• Script editor built in — paste from Google Docs, Notion, or anywhere else; blank lines become paragraph spacing.
-• Works with any recorder or call — Loom, Zoom, Google Meet, Microsoft Teams, OBS, Riverside, Tella, Descript, Webex, ScreenPal, and anything else you record or present with.
+Unlock Pro inside the extension with a Gumroad license key (valid on up to 3 browsers):
 
-PRO FEATURES — FOR 2-MINUTE INTROS AND LIVE INTERVIEWS (ONE-TIME $14.99)
+• Practice Stage Record & Instant Playback — Record your camera + voice locally while reading, watch and listen back immediately in the Take Playback modal, and download .webm takes (100% in-browser memory — nothing uploaded).
+• Local Voice-Pause Smart Scrolling — Scrolls only while you speak, pauses automatically when you breathe or ad-lib, and resumes the instant you talk again. All audio loudness analysis runs locally in memory.
+• Interview Cue Cards Mode — Up to 10 glanceable Q&A or sales-objection cards (6 interview starters pre-loaded). Jump instantly with pill tabs or Alt+1 through Alt+9.
+• Target-Time Auto-Pacer — Pick 1:00, 2:00, 3:00, or any custom duration. OverPrompter sets the exact WPM automatically and shows a live green → yellow → red pacing bar.
+• 1-Click [VARIABLE] Filler — Automatically detects every [BRACKETED PLACEHOLDER] in your script and swaps in client names, company details, and numbers in one click.
+• Unlimited Saved Scripts — Save, search, and switch between unlimited named scripts.
+• 4 Additional Pro Starter Templates — Upwork / Freelance Proposal Pitch, Founder / Freelancer Profile Intro, Personalized Sales / Agency Pitch, and YouTube / Course Video Hook & Outline.
 
-• Local Voice-Pause — smart auto-scroll that moves only while you speak. Pause for a breath or an ad-lib and it waits after about half a second of silence, then picks up the moment you talk again. Includes adjustable sensitivity and a live mic-level dot. The microphone is requested only when you turn the feature on, and audio never leaves your device.
-• Interview Cue Cards mode — one short card of talking points at a time, with up to 10 cards. Jump between "Tell me about yourself", STAR stories and "Questions for them" with Alt+1…Alt+9 or clickable pill tabs. Six interview cards are pre-filled to get you started.
-• Target-Time Auto-Pacer — pick 1:00, 2:00, 3:00 or a custom time and OverPrompter sets the exact WPM for your script. A slim progress bar along the bottom edge runs green, turns yellow for the last 20%, and goes red if you run over.
-• Unlimited saved scripts — keep named scripts for every role or client, search them, switch in one click, update or delete.
-• 1-click [VARIABLE] Filler — OverPrompter finds every [BRACKETED PLACEHOLDER] in your script, gives you one compact form, and fills them all at once without changing your saved template.
-• Two more Pro templates — Upwork / Freelance Proposal Pitch and Founder / Freelancer Profile Intro.
+KEYBOARD SHORTCUTS
 
-OverPrompter Pro is a one-time $14.99 purchase (no subscription). Buy it on Gumroad, then paste your license key in the Pro license card in Studio or the popup to unlock Pro on that browser. One key works on up to three browsers; refunded or charged-back keys are deactivated.
+• Alt+Shift+L — Show / hide transparent overlay on the current tab
+• Alt+Shift+O — Open OverPrompter Studio
+• Space — Play / pause (or cancel retake countdown)
+• R — Retake from top with 3-2-1 countdown
+• ↑ / ↓ — Speed +10 / −10 WPM
+• + / − — Text size +2 / −2 px
+• M — Toggle horizontal mirror
+• T — Open / close live Tune drawer
+• Alt+1…Alt+9 / ← → — Jump between Cue Cards (Pro)
+• Esc — Close drawer, playback modal, or hide overlay
 
-UP AND RUNNING IN 30 SECONDS
+TRANSPARENT CAPTURE NOTE (GOOD TO KNOW)
 
-1. Click the OverPrompter icon and paste your script — or load the free 2-Minute Job Application Intro template.
-2. On a call or sharing a single window? Click "Show transparent overlay", then click the camera button for Webcam-Snap to park the strip right under your webcam.
-3. Reading across apps or recording camera-only? Click "Always-on-top floating window," then "Start floating overlay" in Studio. Keep Studio open while you use it.
-4. Press Space, start your call or recording, and go. Press R whenever you want a clean retake. No second monitor, no memorizing, no re-takes because you lost your place.
+OverPrompter displays your script on your screen — it is not hidden from OS-level full-screen capture. To keep your script out of recordings, record camera-only (e.g. Loom Camera Only) or share/capture a single application window (such as your slide deck) rather than your entire screen.
 
-PRIVATE BY DESIGN
+PRIVACY BY DESIGN
 
-• No account required, no analytics, no tracking, no ad networks, no OverPrompter servers.
-• Your script, settings and cue cards are stored only in your browser's local storage and never leave your computer.
-• No remote code, no ads. The only network request is the optional Gumroad license check when you activate or renew a Pro key — it sends your license key and product ID to Gumroad's license API and nothing else. Microphone audio for Voice-Pause is analysed locally in memory and is never recorded, stored or transmitted.
-
-PERMISSIONS, IN PLAIN ENGLISH
-
-• storage — saves your script, settings, cue cards, saved scripts, license state and window size locally.
-• activeTab and scripting — lets the extension show or hide the overlay on the tab you are viewing, only after you click the extension or press its shortcut. OverPrompter does not request access to all websites and cannot read your browsing history.
-• api.gumroad.com (host permission) — used only to verify your Pro license key with Gumroad when you click Activate or when a stored key is re-checked.
-• Microphone (optional, browser prompt) — requested only when you switch Voice-Pause on, used only to measure loudness locally.
-
-GOOD TO KNOW
-
-• Works on Chrome and Edge 116+ on Windows, macOS, and Linux (desktop).
-• Extensions cannot draw on Chrome's own pages (chrome://, the Web Store, the New Tab page) or some protected pages. The popup tells you when a page is off-limits.
-• Local files (file://) need "Allow access to file URLs" enabled on the extension's Details page.
-• The page overlay is removed when you navigate or reload; click the button (or press Alt+Shift+L) again on the new page. Browser fullscreen video and fullscreen slide shows can cover it.
-• Chrome does not allow transparent or click-through Picture-in-Picture windows, so the floating window is an opaque dark card with adjustable shading. The page overlay is the see-through option.
-• The floating window closes when Studio closes — Chrome ties its lifetime to the page that opened it.
-• The extension cannot hide its overlay from screen capture; whatever is on the captured screen appears in your recording.
-
-Stop re-recording because you looked away. Keep your eyes on the lens, your script in view, and your best take in the can — with OverPrompter.
+• No accounts, no analytics, no trackers, no remote code.
+• Your scripts, settings, cue cards, camera preview, microphone loudness analysis, and local practice recordings stay strictly on your device.
+• The only network request the extension ever makes is verifying an optional Pro license key with Gumroad (api.gumroad.com).
 ```
 
 ---
 
-## 3. Single-purpose statement (dashboard → Privacy practices)
+## PART 2: Gumroad Product Page (`OverPrompter Pro — Lifetime License`)
 
+Copy and paste directly into your Gumroad product description (`https://technojet.gumroad.com/l/OverPrompterPro`).
+
+### Gumroad Title
 ```
-OverPrompter displays the user's own script as a scrolling teleprompter or as cue cards, over the current web page or in an always-on-top floating window, while they record, present, or join calls. It optionally verifies a Pro license key with Gumroad to unlock extra features.
+OverPrompter Pro — Lifetime License (Chrome & Edge Teleprompter)
 ```
 
-## 4. Permission justifications (dashboard → Privacy practices)
+### Gumroad Price Suggestion
+- **Standard Price:** `$14.99` (one-time payment, lifetime license for 1.x updates, up to 3 browsers)
+- **Launch Discount Code (optional):** `LAUNCH` for `$9.99` (first 100 buyers or launch week)
 
-- **storage** — Used only to save the user's teleprompter scripts, display settings (speed, text size, background opacity, reading line, mirror, alignment, Voice-Pause, target time), cue cards, saved-script library, window geometry and cached Pro license state locally in `chrome.storage.local`.
-- **activeTab** — Grants temporary access to the active tab only when the user clicks the extension icon, uses its toolbar popup, or presses its keyboard shortcut, so the extension can show or hide the teleprompter overlay in that tab. It is not used for tracking or background browsing access.
-- **scripting** — Used to inject the extension's own overlay renderer (shared.js, license.js, prompter.js, content.js) into the active tab after a user gesture, and to query whether the overlay is currently visible. No third-party code is injected.
-- **Host permission (`https://api.gumroad.com/*`)** — Used exclusively for Pro license verification: when the user clicks **Activate** in the Pro license card, or when a stored key is due for its periodic re-check, the extension sends an HTTPS request to Gumroad's license verify endpoint with the product ID, the license key the user entered and an activation-counter flag. The response (validity, refund/chargeback status, activation count, buyer email for display) is stored locally as license state. The permission is scoped to Gumroad's API only; no other host permissions are requested. `<all_urls>` appears only in `web_accessible_resources` so the injected stylesheet can load in the page's Shadow DOM; it is not a host permission.
-- **Microphone (optional, not a manifest permission)** — The browser's microphone permission prompt appears only after the user explicitly switches Voice-Pause (a Pro feature) on. Audio is processed locally in memory with the Web Audio API to measure loudness only; it is never recorded, stored or transmitted, and capture stops when Voice-Pause is turned off or the teleprompter is closed.
+### Gumroad Product Description (Copy & Paste)
 
-### Remote code
+```markdown
+## Stop freezing on camera. Nail every call, pitch, and intro video in one take.
 
-**No, I am not using remote code.** Everything that runs ships in the package; there are no CDNs, no eval, no external scripts. The only network request is a data call to Gumroad's license verification API (`https://api.gumroad.com/v2/licenses/verify`) used to check a Pro license key. No code or executable content is fetched or executed from Gumroad or anywhere else.
+**OverPrompter Pro** turns Chrome & Edge into a private, zero-subscription teleprompter studio—combining a transparent overlay, an always-on-top floating window, and an offline Practice Stage with instant take playback.
 
-### Data usage (dashboard → Privacy practices)
+**Pay once ($14.99). No monthly subscription. No account required. Works on up to 3 browsers.**
 
-Disclose the single data type the extension touches beyond local storage:
+---
 
-- **Authentication information** — the Pro license key the user chooses to enter, sent to Gumroad only to verify the purchase, together with the product ID and a use-count flag. It is stored locally so Pro stays unlocked. It is not sold, not used for advertising, not used for creditworthiness, and is not transferred to anyone other than Gumroad for the stated purpose.
-- **Personally identifiable information** — the buyer email returned by Gumroad as part of the license response is stored locally and shown masked ("Licensed to jd***@example.com") in the license card. It is never sent anywhere by the extension.
-- Everything else — script text, templates, saved scripts, cue cards, display settings, Voice-Pause settings and microphone loudness — stays on the device in `chrome.storage.local` (microphone audio is never stored at all). The extension does not collect health information, financial and payment information (Gumroad handles payment), personal communications, location, web history, user activity, or website content.
-- Certify the three developer representations (no sale to third parties, no use unrelated to single purpose, no use for creditworthiness/lending). In the "Data usage" tab also check the boxes that reflect the limited use above; if the dashboard offers only "does NOT collect" checkboxes, use the privacy policy text below to disclose the Gumroad license check accurately, and make sure the listing description matches.
+### Why Professionals Upgrade to Pro
 
-### Privacy policy URL
+- **Non-Native English Speakers (ESL Remote Pros):** Sound fluent, crisp, and confident on US/UK interviews and client calls—with **Cue Cards (`Alt+1`–`Alt+9`)** and **Local Voice-Pause** keeping your exact phrasing right under your webcam.
+- **Sales Reps, Closers & Agency Owners:** Handle every pricing and timeline objection live (`"Too expensive"`, `"Need to think"`, `"Competitor X"`) with instant **Cue Cards** and **1-Click `[VARIABLE]` Filler**—without paying $99/month for an AI call bot.
+- **Camera-Shy & Introverted Professionals:** Never blank out when the red recording light turns on. Rehearse privately in the **Practice Stage**, record a quick local take, and watch it back until you feel 100% confident.
+- **Online Tutors & Coaches (Preply, iTalki, Cambly):** Record a crisp 1-minute or 2-minute tutor intro video using **Target-Time Auto-Pacer** so your eye contact and pacing win more booked students.
+- **Startup Founders & Podcast Guests:** Deliver 2-minute investor updates and podcast guest answers in one clean take without forgetting key metrics or CTAs.
+- **Solo Video Creators (Finance, Tech, Wellness):** Deliver dense, fact-heavy scripts with **Local Voice-Pause** and **Webcam-Snap**—zero awkward pauses and way less editing.
 
-Required once you use the Gumroad host permission, because license data leaves the browser. Publish a short page (GitHub Gist / GitHub Pages / your site) using the text below, then paste its URL in the dashboard.
+---
+
+### What You Unlock Instantly with Your Pro License Key
+
+| Feature | Free | Pro ($14.99 Once) |
+| --- | :---: | :---: |
+| Transparent Page Overlay + Always-On-Top Floating Window | ✓ | ✓ |
+| Built-In Practice Stage (3 Scenes + Local Camera Mirror) | ✓ | ✓ |
+| Webcam-Snap Preset + One-Key Retake (`R` 3-2-1 Countdown) | ✓ | ✓ |
+| 2 Free Starter Templates (Job Intro + 60s Product Demo) | ✓ | ✓ |
+| **Practice Stage Record & Instant Playback** (`.webm` download) | — | **✓** |
+| **Local Voice-Pause Smart Scrolling** (scrolls only when you speak) | — | **✓** |
+| **Interview & Sales Cue Cards** (up to 10 cards, `Alt+1`–`Alt+9`) | — | **✓** |
+| **Target-Time Auto-Pacer** (`1:00` / `2:00` / `3:00` / custom + live bar) | — | **✓** |
+| **1-Click `[VARIABLE]` Filler** (swap `[CLIENT NAME]` etc. in 1 click) | — | **✓** |
+| **Unlimited Named Scripts** with instant search & switching | 1 script | **Unlimited** |
+| **4 Pro Starter Templates** (Upwork Pitch, Founder Intro, Sales Outreach, YouTube Hook) | — | **✓** |
+
+---
+
+### How to Activate (Takes 10 Seconds)
+
+1. Install **OverPrompter** free from the Chrome Web Store (works on Chrome & Edge 116+).
+2. Copy the **license key** from your Gumroad receipt right after checkout.
+3. Open **OverPrompter** → scroll to **Pro license** → paste your key → click **Activate**.
+4. Every Pro feature unlocks instantly across the popup, Studio, overlay, floating window, and Practice Stage.
+
+---
+
+### 100% Private & Local-First
+
+- **No servers, no accounts, no cloud uploads.**
+- Your scripts, cue cards, saved library, microphone loudness analysis, and recorded practice takes stay strictly on your own computer.
+- Works offline for up to 14 days between quiet automatic license checks.
+
+---
+
+### Honest Note on Screen Recording
+
+OverPrompter draws on your screen (Chrome extensions cannot hide windows from OS-level full-screen capture). To keep your script invisible in final videos, record **camera-only** (e.g. Loom Camera Only) or share/capture a **single window** (like your slide deck) instead of your entire screen.
+
+### FAQ
+
+- **Is this a subscription?** No—one-time payment for OverPrompter Pro (includes all v1.x updates).
+- **How many computers/browsers can I activate?** Up to **3 browsers** per license key. Need a reset after switching laptops? Reply to your receipt and we'll reset it for you.
+- **Does it work on Mac and Windows?** Yes—works on desktop Chrome and Microsoft Edge (v116+) on Windows, macOS, and Linux.
+```
+
+---
+
+## PART 3: Chrome Web Store Privacy Practices & Permissions
+
+### Single Purpose Statement
+> OverPrompter provides a transparent in-page teleprompter overlay, an always-on-top floating teleprompter window, and an offline Practice Stage so users can read and rehearse scripts while recording videos, presenting, or joining calls.
+
+### Permission Justifications
+- **`storage`** — Saves the user's scripts, saved script library, cue cards, display preferences, window geometry, and optional Pro license state locally in `chrome.storage.local`.
+- **`activeTab`** — Grants temporary access to the active tab solely when the user explicitly clicks the toolbar icon or presses `Alt+Shift+L` to toggle the teleprompter overlay.
+- **`scripting`** — Injects the teleprompter overlay UI into the current tab only when invoked by the user via the popup or `Alt+Shift+L`.
+- **`https://api.gumroad.com/*` (Host permission)** — Used strictly to verify an optional user-entered OverPrompter Pro license key against Gumroad's public license API (`POST https://api.gumroad.com/v2/licenses/verify`). No other network requests are made.
+- **Optional Microphone / Camera** — Requested via standard browser permission prompts only when the user explicitly enables **Voice-Pause**, **Camera Mirror**, or **Record Take** in the Practice Stage. Audio and video are processed 100% locally in memory and never uploaded.
+- **Remote code:** **No** — all code is bundled inside the extension package.
+
+### Privacy Policy (Host on GitHub Pages / Gist & paste URL in CWS Dashboard)
 
 ```
 OverPrompter Privacy Policy
 
-OverPrompter does not collect, sell, or share personal data for advertising or analytics, and it has no servers or user accounts. Your teleprompter scripts, settings, cue cards and window size are stored only in your browser's local storage on your own device.
+OverPrompter does not collect, sell, or share personal data for advertising or analytics, and operates with no backend servers or user accounts. Your scripts, saved library, cue cards, display settings, and window positions are stored locally on your device using chrome.storage.local.
 
-Pro license check: if you choose to activate an OverPrompter Pro license, the extension sends the license key you entered, together with the OverPrompter product ID and an activation-counter flag, to Gumroad's license verification API (https://api.gumroad.com/v2/licenses/verify) to confirm the purchase. Gumroad returns whether the license is valid, its activation count, and the purchase email, which is stored locally and shown masked in the extension. This information is used only to unlock and maintain Pro features; it is not sold or shared with anyone else. If you never activate a license, the extension makes no network requests.
+Pro License Verification: If you choose to activate OverPrompter Pro, the extension sends your entered license key, the public OverPrompter Gumroad product ID, and an activation-count flag to Gumroad's license API (https://api.gumroad.com/v2/licenses/verify). Gumroad returns license validity, activation count, and the buyer email, which is stored locally and displayed masked inside the extension. If you do not activate Pro, the extension makes zero network requests.
 
-Microphone: Voice-Pause (a Pro feature) requests microphone access only when you switch it on. Audio is analysed locally in memory to measure loudness - it is never recorded, stored, or transmitted - and the microphone is released when you turn Voice-Pause off or close the teleprompter.
+Microphone & Camera: Voice-Pause (Pro) requests microphone access only when toggled on; audio loudness is analyzed locally in memory and never recorded or transmitted. The Practice Stage's Camera Mirror (Free) and Record Take (Pro) request camera/microphone access only when clicked; previews and recordings stay strictly in browser memory (and optional local downloads) and are never uploaded anywhere.
 
-The extension uses the "activeTab" and "scripting" permissions solely to display or hide its teleprompter overlay in the tab you are viewing after you click the extension icon or use its keyboard shortcut. The "storage" permission is used solely to remember your script, settings and license state locally.
+Permissions: "activeTab" and "scripting" are used solely to show or hide the teleprompter overlay on the active tab when invoked by the user. "storage" is used solely to persist scripts, settings, and license state locally.
 
-Contact: <your email address>
+Contact: <your-support-email@example.com>
 ```
 
 ---
 
-## 5. Assets that get you featured
+## PART 4: Pre-Launch Checklist (Publish Today!)
 
-Chrome Web Store editors look for a clear, single-purpose utility, a polished listing, real screenshots, and minimal, well-justified permissions — the permission set here (no broad host access, a single scoped Gumroad API host permission, no remote code) is a strong signal as long as the privacy disclosures below are filled in honestly. Put your best visuals first.
-
-| Asset | Size | What to show | Caption to aim for |
-| --- | --- | --- | --- |
-| Screenshot 1 (hero) | 1280×800 | The transparent page overlay at 0% background over a recognizable page, with text large and legible. | "Look like you memorized it — in one take." |
-| Screenshot 2 | 1280×800 | Webcam-Snap strip locked at top-centre over a page or recording scene. | "Snap it under your webcam. Eyes on the lens." |
-| Screenshot 3 | 1280×800 | Cue Cards mode showing a card with pill tabs and the Alt+1–9 shortcut. | "Interview cue cards. Alt+1–9 to jump." |
-| Screenshot 4 | 1280×800 | Floating always-on-top window over a slide deck or video call (generic UI, no competitor logos). | "Floats above every app you present with." |
-| Screenshot 5 | 1280×800 | Studio window next to the floating teleprompter, showing Voice-Pause, Target-Time pacer and the Pro license card. | "Voice-Pause, auto-pacer and scripts in Studio." |
-| Screenshot 6 (optional) | 1280×800 | Popup with script editor, templates, launch buttons and license card. | "Paste. Click. Go." |
-| Small promo tile | 440×280 | Gradient icon + "Look like you memorized it." + "Transparent teleprompter" | — |
-| Marquee promo tile (optional) | 1400×560 | Overlay over a recording scene + hook headline | — |
-| Demo video (optional, YouTube) | 30–45 s | 5 s hook, 10 s page overlay, 10 s floating window, 5 s settings, 5 s CTA. No audio needed if captions are on screen. | — |
-
-Screenshot rules that matter for review: no misleading UI, no competitor trademarks or logos, no fake five-star badges, no "Chrome" logos, and the extension must actually look like that. Use a clean 1280×800 canvas with the real product UI at readable scale.
-
-### Promo copy for the small tile
-
-Headline: **Look like you memorized it.**
-Subline: **Transparent teleprompter for any screen.**
-Badge (optional): **Free · No account**
-
-### Optional 30-second video script
-
-- 0–4 s (hook): "You didn't forget your lines. You just looked away from the camera." — screen shows a scrolling script sitting transparently over a page, with the presenter looking at the lens.
-- 4–14 s: "OverPrompter is a transparent teleprompter that lives in your browser. Paste your script, hit show, and the words sit right over the page — for calls, demos, webinars, and camera-only recordings."
-- 14–24 s: "Reading across apps or presenting full screen? Open the floating window. It stays on top of every app while you stay on script."
-- 24–30 s: "Truly transparent or always on top — your script, your pace, your best take. OverPrompter. Free on the Chrome Web Store."
-
----
-
-## 6. Pre-submission checklist
-
-- [ ] Load the unpacked folder once in desktop Chrome 116+ and click through popup → overlay → Studio → floating window, including the free features (Webcam-Snap, R retake, free template) and the free-tier gates.
-- [x] Gumroad product wired: `license.js` contains the real `GUMROAD_PRODUCT_ID` (`m0H28deIqoBqbFQ8ZV8xyg==`) and `GUMROAD_PRODUCT_URL` (`https://technojet.gumroad.com/l/OverPrompterPro`), with `PRO_PRICE = '$14.99'`. Confirm “Generate a unique license key per sale” is enabled on the Gumroad product and the price matches before publishing.
-- [ ] Test a real purchase → Activate → Deactivate → refund/revoke flow against the live Gumroad product on a clean profile.
-- [ ] Replace the placeholder contact email in the privacy policy before publishing it.
-- [ ] Upload `icons/icon128.png` as the store icon (it is already in the manifest).
-- [ ] Add the 1280×800 screenshots above; keep the hook screenshot first.
-- [ ] Paste the short description (≤132 chars) and the detailed description.
-- [ ] Fill in the Privacy practices tab with the single-purpose statement, the per-permission justifications (including the `https://api.gumroad.com/*` host permission and the optional microphone use), the "no remote code" answer, and the data-usage disclosures for the license key and buyer email.
-- [ ] Publish the privacy policy (updated for Gumroad license verification and local-only microphone analysis) and add its URL.
-- [ ] Set visibility (Public) and regions.
-- [ ] Submit for review. Typical review is a few days; feature decisions are editorial and not guaranteed, but a tight listing like this one is what editors shortlist.
+- [x] **Unified single extension** with Free + Pro Gumroad gating (no manual sideloading required).
+- [x] **Live Gumroad license verification** tested and confirmed (`GUMROAD_PRODUCT_ID` + `https://technojet.gumroad.com/l/OverPrompterPro`).
+- [x] **6 starter templates** (2 Free, 4 Pro), **Built-In Practice Stage** (3 scenes + Camera Mirror + Pro Record & Instant Playback), and **25px default typography** verified in browser with zero errors.
+- [x] **YouTube / Onboarding video suite** rendered in [`tutorial/`](file:///F:/AI%20Projects/teleprompter/tutorial) (`OverPrompter_Full_Tour.mp4` + 9 modular 1080p clips + `youtube_chapters.txt`).
+- [ ] Replace `<your-support-email@example.com>` in the Privacy Policy and host it on a public URL (e.g., GitHub Pages or GitHub Gist).
+- [ ] Zip the extension folder (excluding `.git/`, `tutorial/`, `MARKET_RESEARCH.md`, `STORE_LISTING.md`, `FEATURES.md`, `.gitignore`) and upload to the Chrome Web Store Developer Dashboard.
+- [ ] Paste **Part 1** into Chrome Web Store, **Part 2** into Gumroad, upload `OverPrompter_Full_Tour.mp4` to YouTube with `tutorial/youtube_chapters.txt`, and publish!
