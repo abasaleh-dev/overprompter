@@ -31,7 +31,7 @@
 
   const DEFAULT_SETTINGS = Object.freeze({
     wpm: 150,
-    fontSize: 44,
+    fontSize: 25,
     bgOpacity: 0.3,
     guide: 0.34,
     align: 'center',

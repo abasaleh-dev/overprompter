@@ -18,6 +18,7 @@ Each feature is also exported as a standalone clip so you can embed it in onboar
 | [`01_free_transparent_overlay.mp4`](./01_free_transparent_overlay.mp4) | **FREE** | Transparent Page Overlay, smooth scrolling (`Space`), live Tune drawer (`T`: opacity, text size, speed, read line, mirror) |
 | [`02_free_webcam_snap_retake.mp4`](./02_free_webcam_snap_retake.mp4) | **FREE** | Webcam-Snap top-center high-contrast strip & One-Key Retake (`R`) with 3-2-1 countdown |
 | [`03_free_floating_studio.mp4`](./03_free_floating_studio.mp4) | **FREE** | OverPrompter Studio & Always-On-Top Floating Window (Document Picture-in-Picture) |
+| [`09_free_practice_stage.mp4`](./09_free_practice_stage.mp4) | **FREE** | Built-In Practice Stage (Playground): Presentation Deck, Live Interview & Intro Practice with local camera mirror |
 | [`04_pro_activation.mp4`](./04_pro_activation.mp4) | **PRO** | Instant Gumroad License Key activation (no subscription, no account) |
 | [`05_pro_templates_variables_library.mp4`](./05_pro_templates_variables_library.mp4) | **PRO** | Pro Starter Templates, 1-Click `[VARIABLE]` Filler & Unlimited Searchable Saved Scripts |
 | [`06_pro_target_time_pacer.mp4`](./06_pro_target_time_pacer.mp4) | **PRO** | Target-Time Auto-Pacer (1:00 / 2:00 / 3:00 / custom) with live green → yellow → red pacing bar |
