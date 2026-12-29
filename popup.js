@@ -23,7 +23,9 @@
     overlayIcon: $('overlayIcon'),
     overlayLabel: $('overlayLabel'),
     openStudio: $('openStudio'),
-    openPractice: $('openPractice')
+    openPractice: $('openPractice'),
+    openStudioHeader: $('openStudioHeader'),
+    openPracticeHeader: $('openPracticeHeader')
   };
 
   const ICONS = {
@@ -395,6 +397,8 @@
     els.toggleOverlay.addEventListener('click', toggleOverlay);
     els.openStudio.addEventListener('click', openStudio);
     if (els.openPractice) els.openPractice.addEventListener('click', openPractice);
+    if (els.openStudioHeader) els.openStudioHeader.addEventListener('click', openStudio);
+    if (els.openPracticeHeader) els.openPracticeHeader.addEventListener('click', openPractice);
 
     els.wpmMinus.addEventListener('click', () => changeSetting('wpm', -10));
     els.wpmPlus.addEventListener('click', () => changeSetting('wpm', 10));
