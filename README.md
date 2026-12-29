@@ -26,6 +26,7 @@ Everything from v1.0 — the transparent overlay, the always-on-top window, mirr
 | Starter templates — *2-Minute Job Application Intro*, *60-Second Product Demo* | ✓ | ✓ |
 | Starter templates — *Upwork / Freelance Proposal Pitch*, *Founder / Freelancer Profile Intro*, *Personalized Sales / Agency Pitch*, *YouTube / Course Video Hook & Outline* | — | ✓ |
 | **Practice Stage (Playground)** — offline sandbox with Presentation Deck, Live Interview & Intro scenes + optional local camera mirror | ✓ | ✓ |
+| **Practice Stage Record & Instant Playback** — record camera + voice locally, review takes instantly, download `.webm` | — | ✓ |
 | **Local Voice-Pause** — scrolls only while you speak; pauses on silence | — | ✓ |
 | **Interview Cue Cards mode** — up to 10 short Q&A cards, `Alt+1`…`Alt+9`, pill tabs | — | ✓ |
 | **Target-Time Auto-Pacer** — 1:00 / 2:00 / 3:00 / custom, live WPM, green → yellow → red bar | — | ✓ |

@@ -17,6 +17,20 @@
 
   const camBtn = $('camBtn');
   const camNotice = $('camNotice');
+  const recordBtn = $('recordBtn');
+  const recordBtnLabel = $('recordBtnLabel');
+  const recordProTag = $('recordProTag');
+  const reviewBtn = $('reviewBtn');
+  const reviewModal = $('reviewModal');
+  const reviewVideo = $('reviewVideo');
+  const reviewMeta = $('reviewMeta');
+  const downloadTakeBtn = $('downloadTakeBtn');
+  const closeReviewBtn = $('closeReviewBtn');
+  const retakeFromReviewBtn = $('retakeFromReviewBtn');
+  const discardTakeBtn = $('discardTakeBtn');
+  const proToast = $('proToast');
+  const proToastUpgradeBtn = $('proToastUpgradeBtn');
+  const proToastCloseBtn = $('proToastCloseBtn');
   const togglePrompterBtn = $('togglePrompterBtn');
   const openStudioBtn = $('openStudioBtn');
   const interviewVideo = $('interviewVideo');
@@ -107,7 +121,193 @@
   }
 
   camBtn.addEventListener('click', toggleCamera);
-  window.addEventListener('pagehide', stopCamera);
+  window.addEventListener('pagehide', () => {
+    stopRecording(false);
+    discardTake();
+    stopCamera();
+  });
+
+  /* ───────────── Local Record & Instant Playback (Pro) ───────────── */
+
+  let mediaRecorder = null;
+  let recStream = null;
+  let recChunks = [];
+  let recStartedAt = 0;
+  let recTimer = null;
+  let lastTakeUrl = '';
+  let lastTakeSec = 0;
+
+  function formatRecTime(ms) {
+    const total = Math.max(0, Math.floor(ms / 1000));
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function updateProControls() {
+    const pro = isPro();
+    if (recordProTag) recordProTag.hidden = pro;
+    if (pro && proToast) proToast.hidden = true;
+  }
+
+  function showProToast() {
+    if (proToast) proToast.hidden = false;
+  }
+
+  function hideProToast() {
+    if (proToast) proToast.hidden = true;
+  }
+
+  function discardTake() {
+    if (reviewVideo) {
+      reviewVideo.pause();
+      reviewVideo.removeAttribute('src');
+      reviewVideo.load();
+    }
+    if (lastTakeUrl) {
+      try { URL.revokeObjectURL(lastTakeUrl); } catch (_) { /* ignore */ }
+      lastTakeUrl = '';
+    }
+    lastTakeSec = 0;
+    if (reviewBtn) reviewBtn.hidden = true;
+    if (reviewModal) reviewModal.hidden = true;
+  }
+
+  function openReviewModal() {
+    if (!lastTakeUrl || !reviewModal || !reviewVideo) return;
+    if (prompter && prompter.getState().visible) {
+      prompter.hide();
+      updateToggleLabel();
+    }
+    reviewVideo.src = lastTakeUrl;
+    if (downloadTakeBtn) downloadTakeBtn.href = lastTakeUrl;
+    if (reviewMeta) {
+      reviewMeta.textContent = 'Take duration: ' + formatRecTime(lastTakeSec * 1000) + ' · Stored locally in browser memory — nothing is uploaded.';
+    }
+    reviewModal.hidden = false;
+    reviewVideo.play().catch(() => {});
+  }
+
+  function closeReviewModal() {
+    if (reviewVideo) reviewVideo.pause();
+    if (reviewModal) reviewModal.hidden = true;
+  }
+
+  function releaseRecStream() {
+    if (recStream) {
+      recStream.getTracks().forEach((t) => {
+        try { t.stop(); } catch (_) { /* ignore */ }
+      });
+      recStream = null;
+    }
+  }
+
+  function stopRecording(openPlayback) {
+    if (recTimer !== null) {
+      clearInterval(recTimer);
+      recTimer = null;
+    }
+    if (recordBtn) {
+      recordBtn.classList.remove('is-recording');
+      recordBtn.setAttribute('aria-pressed', 'false');
+    }
+    if (recordBtnLabel) recordBtnLabel.textContent = 'Record take';
+
+    if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+      const wantReview = Boolean(openPlayback);
+      mediaRecorder.onstop = () => {
+        const mime = (mediaRecorder && mediaRecorder.mimeType) || 'video/webm';
+        const blob = new Blob(recChunks, { type: mime });
+        recChunks = [];
+        releaseRecStream();
+        mediaRecorder = null;
+        if (!wantReview || blob.size === 0) return;
+        discardTake();
+        lastTakeUrl = URL.createObjectURL(blob);
+        lastTakeSec = Math.max(1, Math.round((Date.now() - recStartedAt) / 1000));
+        if (reviewBtn) reviewBtn.hidden = false;
+        openReviewModal();
+      };
+      try { mediaRecorder.stop(); } catch (_) { releaseRecStream(); mediaRecorder = null; }
+    } else {
+      releaseRecStream();
+      mediaRecorder = null;
+    }
+  }
+
+  async function startRecording() {
+    showCamNotice('');
+    if (!isPro()) {
+      showProToast();
+      return;
+    }
+    if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+      stopRecording(true);
+      return;
+    }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+      showCamNotice('Local video recording is not supported in this browser.');
+      return;
+    }
+    try {
+      recStream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+      // Also mirror live video into the stage preview tiles while recording
+      [interviewVideo, introVideo].forEach((vid) => {
+        if (!vid) return;
+        vid.srcObject = recStream;
+        vid.hidden = false;
+      });
+      if (interviewAvatar) interviewAvatar.hidden = true;
+      if (introPlaceholder) introPlaceholder.hidden = true;
+      if (interviewCamState) interviewCamState.textContent = 'Recording locally…';
+      if (scenes.deck.classList.contains('is-active')) setScene('intro');
+
+      const preferred = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+      const mimeType = preferred.find((m) => MediaRecorder.isTypeSupported(m)) || '';
+      recChunks = [];
+      mediaRecorder = mimeType ? new MediaRecorder(recStream, { mimeType }) : new MediaRecorder(recStream);
+      mediaRecorder.ondataavailable = (ev) => {
+        if (ev.data && ev.data.size > 0) recChunks.push(ev.data);
+      };
+      recStartedAt = Date.now();
+      mediaRecorder.start(250);
+
+      recordBtn.classList.add('is-recording');
+      recordBtn.setAttribute('aria-pressed', 'true');
+      recordBtnLabel.textContent = 'Stop (0:00)';
+      recTimer = setInterval(() => {
+        if (recordBtnLabel) recordBtnLabel.textContent = 'Stop (' + formatRecTime(Date.now() - recStartedAt) + ')';
+      }, 250);
+    } catch (_) {
+      showCamNotice('Camera or microphone permission was denied. Allow access to record a practice take.');
+      releaseRecStream();
+    }
+  }
+
+  if (recordBtn) recordBtn.addEventListener('click', startRecording);
+  if (reviewBtn) reviewBtn.addEventListener('click', openReviewModal);
+  if (closeReviewBtn) closeReviewBtn.addEventListener('click', closeReviewModal);
+  if (discardTakeBtn) discardTakeBtn.addEventListener('click', discardTake);
+  if (retakeFromReviewBtn) {
+    retakeFromReviewBtn.addEventListener('click', () => {
+      closeReviewModal();
+      if (prompter && !prompter.getState().visible) {
+        prompter.show();
+        updateToggleLabel();
+      }
+      startRecording();
+    });
+  }
+  if (proToastUpgradeBtn) {
+    proToastUpgradeBtn.addEventListener('click', () => {
+      hideProToast();
+      chrome.runtime.sendMessage({ type: 'OP_OPEN_STUDIO', startPip: false }).catch(() => {});
+    });
+  }
+  if (proToastCloseBtn) proToastCloseBtn.addEventListener('click', hideProToast);
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && reviewModal && !reviewModal.hidden) closeReviewModal();
+  });
 
   /* ───────────── Embedded Teleprompter Overlay ───────────── */
 
@@ -200,6 +400,7 @@
     if (changes[core.KEYS.license]) {
       state.license = changes[core.KEYS.license].newValue || null;
       prompter.update({ pro: isPro() });
+      updateProControls();
     }
   });
 
@@ -265,6 +466,7 @@
 
     prompter.show();
     updateToggleLabel();
+    updateProControls();
   }
 
   initPrompter();

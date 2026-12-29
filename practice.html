@@ -114,9 +114,41 @@
       </div>
       <div class="dock-actions">
         <button type="button" class="action-btn" id="camBtn" aria-pressed="false" title="Optional local webcam mirror to practice eye contact (never recorded)">Camera mirror</button>
+        <button type="button" class="action-btn action-record" id="recordBtn" aria-pressed="false" title="Record your camera + voice locally and play back instantly (Pro)">
+          <span class="rec-dot" aria-hidden="true"></span>
+          <span id="recordBtnLabel">Record take</span>
+          <span class="pro-tag" id="recordProTag">PRO</span>
+        </button>
+        <button type="button" class="action-btn" id="reviewBtn" hidden>Review last take</button>
         <button type="button" class="action-btn" id="togglePrompterBtn">Hide prompter</button>
       </div>
     </footer>
+
+    <!-- Instant Playback Review Modal (Pro) -->
+    <div class="review-backdrop" id="reviewModal" hidden role="dialog" aria-modal="true" aria-labelledby="reviewTitle">
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h2 class="review-title" id="reviewTitle">Take Playback</h2>
+            <p class="review-sub" id="reviewMeta">Recorded locally in browser memory — nothing is uploaded.</p>
+          </div>
+          <button type="button" class="action-btn" id="closeReviewBtn" aria-label="Close playback">Close</button>
+        </div>
+        <video class="review-video" id="reviewVideo" controls playsinline></video>
+        <div class="review-actions">
+          <a class="action-btn action-primary" id="downloadTakeBtn" download="overprompter-practice-take.webm">Download .webm</a>
+          <button type="button" class="action-btn" id="retakeFromReviewBtn">Record another take</button>
+          <button type="button" class="action-btn" id="discardTakeBtn">Discard</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pro Upgrade Toast for Free users -->
+    <div class="pro-toast" id="proToast" hidden role="alert">
+      <span><b>Record &amp; Instant Playback</b> is a Pro feature. Upgrade once ($14.99) to record takes locally, watch them back, and download <code>.webm</code>.</span>
+      <button type="button" class="action-btn action-primary" id="proToastUpgradeBtn">Unlock Pro</button>
+      <button type="button" class="action-btn" id="proToastCloseBtn" aria-label="Dismiss">✕</button>
+    </div>
   </div>
 
   <script src="shared.js"></script>
