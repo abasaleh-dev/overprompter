@@ -15,9 +15,9 @@ OverPrompter — Transparent Teleprompter
 
 ### 2. Short Description (max 132 characters)
 
-**Top Pick (126 characters — SEO + emotional hook):**
+**Top Pick (131 characters — Remote Jobs + SEO + emotional hook):**
 ```
-Stop freezing on camera. Transparent teleprompter, interview cue cards, voice-pause & offline practice stage for any call.
+Transparent teleprompter for remote job interviews, 2-minute intro videos & calls. Cue cards, voice-pause & offline practice stage.
 ```
 
 **Alternative (118 characters):**
@@ -30,7 +30,7 @@ Look like you memorized it. Transparent teleprompter overlay, always-on-top wind
 - **Language:** English (United States)
 
 ### 4. Target SEO Keywords (naturally woven into the copy below)
-`transparent teleprompter`, `chrome teleprompter extension`, `always on top teleprompter`, `interview cue cards`, `voice activated teleprompter`, `webcam teleprompter`, `teleprompter for Zoom Google Meet Loom OBS`, `video pitch teleprompter`, `online tutor intro video`, `teleprompter practice stage`
+`transparent teleprompter`, `chrome teleprompter extension`, `remote job video introduction`, `2 minute intro video teleprompter`, `one-way video interview teleprompter`, `HireVue Willo Spark Hire interview helper`, `Loom camera only teleprompter`, `Upwork video proposal teleprompter`, `interview cue cards`, `voice activated teleprompter`, `webcam teleprompter`, `always on top teleprompter`, `teleprompter for Zoom Google Meet Teams OBS`, `online tutor intro video Preply iTalki`
 
 ### 5. Detailed Description (copy & paste into Chrome Web Store)
 
@@ -43,12 +43,13 @@ No accounts. No subscriptions. 100% local and private.
 
 WHO OVERPROMPTER IS BUILT FOR
 
-• Non-Native English Speakers & Global Remote Pros — Sound fluent, crisp, and confident on US/UK calls and interviews without searching for the right phrase under pressure.
-• Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling Cue Cards ("Too expensive", "Need to think", "Competitor X") one hotkey away — without paying $99/mo for an AI call bot.
-• Camera-Shy & Introverted Professionals — Eliminate awkward pauses and blanking out mid-sentence. Snap your script directly under your webcam and keep effortless eye contact.
+• Remote Job Seekers & Video Applications — Asked to send a 2-minute intro video on Loom, Upwork, LinkedIn, or a one-way interview (HireVue, Willo, Spark Hire)? Snap your script right under your webcam, keep natural eye contact, and nail your remote job application in one take.
+• Non-Native English Speakers (ESL Remote Pros) — Sound fluent, crisp, and confident on US/UK remote interviews and client calls without searching for the right word under pressure.
+• Live Job Interviews (Zoom, Google Meet, Microsoft Teams) — Keep up to 10 glanceable STAR stories, "Tell me about yourself" bullets, and questions for the interviewer one hotkey away (Alt+1–9).
+• Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling Cue Cards ("Too expensive", "Need to think", "Competitor X") on screen without paying $99/mo for an AI call bot.
+• Camera-Shy & Introverted Professionals — Eliminate awkward pauses and blanking out when the red recording light turns on. Rehearse privately in the built-in offline Practice Stage first.
 • Online Tutors & Coaches (Preply, iTalki, Cambly) — Nail your 1-minute or 2-minute tutor intro video with exact pacing so you rank higher and book more students.
-• Startup Founders & Podcast Guests — Deliver tight 2-minute investor updates, product demos, and podcast talking points in one clean take.
-• Solo Video Creators (Tech, Finance, Education) — Read dense scripts and exact numbers smoothly without robotic delivery or hours of jump-cut editing.
+• Startup Founders, Podcast Guests & Solo Video Creators — Deliver tight 2-minute investor updates, product demos, and fact-heavy YouTube explainers smoothly without hours of jump-cut editing.
 
 THREE WAYS TO USE OVERPROMPTER
 
