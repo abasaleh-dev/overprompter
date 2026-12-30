@@ -114,6 +114,17 @@
 </head>
 <body class="bg-white text-ink font-sans antialiased selection:bg-indigo-100 selection:text-indigo-900 overflow-x-hidden">
 
+  <!-- CHROME WEB STORE REVIEW STATUS BANNER -->
+  <div class="bg-ink text-white text-xs sm:text-sm py-2.5 px-4 text-center">
+    <span class="inline-flex items-center gap-2 flex-wrap justify-center">
+      <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+      <span><strong>Chrome Web Store review in progress</strong> — get notified the moment it goes live, or</span>
+      <button type="button" data-open-lead="banner" class="underline font-semibold text-indigo-300 hover:text-white">join free early access</button>
+      <span class="text-slate-400">&middot;</span>
+      <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener" class="underline font-semibold text-emerald-300 hover:text-white">Buy Pro on Gumroad ($14.99) &rarr;</a>
+    </span>
+  </div>
+
   <!-- 1. STICKY NAVBAR -->
   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-borderc">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
@@ -132,15 +143,14 @@
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="#pricing"
+        <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener"
            class="hidden sm:inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-sm font-semibold text-brand hover:bg-brand-light transition-colors">
-          Get Pro
+          Buy Pro
         </a>
-        <!-- TODO: Replace #install with your live Chrome Web Store URL once approved -->
-        <a href="#tour"
+        <button type="button" data-open-lead="navbar"
            class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand hover:bg-brand-hover text-white text-sm font-semibold shadow-sm transition-all active:scale-[0.98]">
-          <span>Add to Chrome — Free</span>
-        </a>
+          <span>Get Free Early Access</span>
+        </button>
       </div>
     </div>
   </header>
@@ -163,18 +173,17 @@
         </p>
 
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-          <!-- TODO: Replace href with your Chrome Web Store listing URL after approval -->
-          <a href="#tour"
+          <button type="button" data-open-lead="hero"
              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-md shadow-indigo-500/20 transition-all active:scale-[0.98]">
-            Watch Live Demo &amp; Install Free
+            Get Free Chrome Extension (In Review)
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
-          </a>
+          </button>
           <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener"
              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-surface text-ink font-semibold text-base border border-borderc shadow-sm transition-all active:scale-[0.98]">
-            Unlock Pro ($14.99 One-Time)
+            Buy Pro on Gumroad ($14.99 One-Time)
           </a>
         </div>
 
@@ -551,9 +560,9 @@
             </div>
 
             <div class="mt-8">
-              <a href="#tour" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-surface hover:bg-slate-100 text-ink font-semibold text-sm border border-borderc transition-colors">
-                Install Free on Chrome
-              </a>
+              <button type="button" data-open-lead="pricing-free" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-surface hover:bg-slate-100 text-ink font-semibold text-sm border border-borderc transition-colors">
+                Notify Me When Free Extension Is Live
+              </button>
             </div>
           </div>
 
@@ -668,11 +677,11 @@
           Rehearse privately in the Practice Stage, snap your script under your webcam, and finish in one smooth take.
         </p>
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-          <a href="#tour" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-lg shadow-indigo-500/25 transition-all">
-            Add OverPrompter to Chrome — Free
-          </a>
+          <button type="button" data-open-lead="final-cta" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-lg shadow-indigo-500/25 transition-all">
+            Notify Me When Live on Chrome (Free)
+          </button>
           <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-base border border-slate-700 transition-all">
-            Get Pro Lifetime ($14.99)
+            Buy Pro on Gumroad ($14.99)
           </a>
         </div>
       </div>
@@ -691,6 +700,56 @@
       </div>
     </div>
   </footer>
+
+  <!-- EARLY-ACCESS LEAD CAPTURE MODAL (CHROME WEB STORE IN REVIEW) -->
+  <div id="leadModal" class="hidden fixed inset-0 z-[100] bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
+    <div class="relative w-full max-w-md rounded-2xl bg-white border border-borderc shadow-2xl p-6 sm:p-7 text-left">
+      <button type="button" id="leadCloseBtn" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-lg bg-surface hover:bg-slate-200 text-muted flex items-center justify-center font-bold">&times;</button>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold mb-3">
+        <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+        Submitted to Chrome Web Store (In Review)
+      </div>
+
+      <h3 id="leadModalTitle" class="text-xl font-extrabold text-ink leading-snug">
+        Get the 1-click Chrome install link the moment Google approves it
+      </h3>
+      <p class="mt-2 text-sm text-muted leading-relaxed">
+        OverPrompter v1.1 is currently under Chrome Web Store review. Drop your email below and we'll notify you immediately when it's live—zero spam.
+      </p>
+
+      <form id="leadForm" class="mt-5 space-y-3">
+        <div>
+          <label for="leadEmail" class="block text-xs font-semibold text-ink mb-1">Your email address</label>
+          <input id="leadEmail" type="email" required placeholder="you@company.com"
+                 class="w-full px-3.5 py-2.5 rounded-xl border border-borderc text-sm text-ink focus:outline-none focus:ring-2 focus:ring-brand" />
+        </div>
+        <div>
+          <label for="leadUseCase" class="block text-xs font-semibold text-ink mb-1">What will you use OverPrompter for?</label>
+          <select id="leadUseCase" class="w-full px-3.5 py-2.5 rounded-xl border border-borderc text-sm text-ink bg-white focus:outline-none focus:ring-2 focus:ring-brand">
+            <option value="Remote Job Interviews">Remote Job Interviews &amp; 2-Min Intros</option>
+            <option value="ESL / English Calls">Non-Native English (ESL) Calls</option>
+            <option value="Sales & Agencies">Sales Calls &amp; Agency Pitches</option>
+            <option value="Online Tutor (Preply/iTalki)">Online Tutor (Preply / iTalki / Cambly)</option>
+            <option value="Founder / Video Creator">Founder Updates &amp; Video Content</option>
+          </select>
+        </div>
+        <button id="leadSubmitBtn" type="submit"
+                class="w-full py-3 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-sm shadow-sm transition-all">
+          Notify Me When Live (Free)
+        </button>
+        <p id="leadMsg" class="hidden text-xs font-medium rounded-xl px-3 py-2"></p>
+      </form>
+
+      <div class="mt-5 pt-4 border-t border-borderc text-center">
+        <p class="text-xs text-muted mb-2.5">Want to lock in the lifetime Pro license right now?</p>
+        <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener"
+           class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface hover:bg-indigo-50 text-brand border border-indigo-200 font-semibold text-xs sm:text-sm transition-colors">
+          Buy OverPrompter Pro on Gumroad ($14.99 Once) &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
 
   <!-- INTERACTIVE DEMO + VIDEO SWITCHER + FAQ -->
   <script>
@@ -892,6 +951,65 @@
           item.setAttribute('data-open', open ? 'false' : 'true');
         });
       });
+
+      // --- Early-Access Lead Capture Modal ---
+      const leadModal = document.getElementById('leadModal');
+      const leadCloseBtn = document.getElementById('leadCloseBtn');
+      const leadForm = document.getElementById('leadForm');
+      const leadEmail = document.getElementById('leadEmail');
+      const leadUseCase = document.getElementById('leadUseCase');
+      const leadSubmitBtn = document.getElementById('leadSubmitBtn');
+      const leadMsg = document.getElementById('leadMsg');
+      let leadSource = 'landing';
+
+      function openLeadModal(src) {
+        leadSource = src || 'landing';
+        leadModal.classList.remove('hidden');
+        leadModal.classList.add('flex');
+        setTimeout(() => leadEmail && leadEmail.focus(), 60);
+      }
+      function closeLeadModal() {
+        leadModal.classList.add('hidden');
+        leadModal.classList.remove('flex');
+      }
+      document.querySelectorAll('[data-open-lead]').forEach((btn) => {
+        btn.addEventListener('click', () => openLeadModal(btn.getAttribute('data-open-lead')));
+      });
+      if (leadCloseBtn) leadCloseBtn.addEventListener('click', closeLeadModal);
+      if (leadModal) leadModal.addEventListener('click', (e) => { if (e.target === leadModal) closeLeadModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && leadModal && !leadModal.classList.contains('hidden')) closeLeadModal(); });
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const email = (leadEmail.value || '').trim();
+          if (!email) return;
+          leadSubmitBtn.disabled = true;
+          leadSubmitBtn.textContent = 'Saving…';
+          leadMsg.classList.add('hidden');
+          try {
+            const res = await fetch('/api/lead', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ email, useCase: leadUseCase.value, source: leadSource })
+            });
+            const data = await res.json();
+            if (res.ok && data.ok) {
+              leadMsg.textContent = data.message || "You're on the early-access list!";
+              leadMsg.className = 'text-xs font-medium rounded-xl px-3 py-2 bg-emerald-50 text-emerald-800 border border-emerald-200';
+              leadEmail.value = '';
+            } else {
+              leadMsg.textContent = (data && data.error) || 'Could not save your email. Please try again.';
+              leadMsg.className = 'text-xs font-medium rounded-xl px-3 py-2 bg-red-50 text-red-700 border border-red-200';
+            }
+          } catch (_) {
+            leadMsg.textContent = 'Network error — please try again in a moment.';
+            leadMsg.className = 'text-xs font-medium rounded-xl px-3 py-2 bg-red-50 text-red-700 border border-red-200';
+          }
+          leadSubmitBtn.disabled = false;
+          leadSubmitBtn.textContent = 'Notify Me When Live (Free)';
+        });
+      }
     })();
   </script>
 </body>

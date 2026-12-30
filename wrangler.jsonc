@@ -1,9 +1,17 @@
 {
   "name": "overprompter-site",
+  "main": "worker.js",
   "compatibility_date": "2026-12-07",
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "binding": "ASSETS"
   },
+  "kv_namespaces": [
+    {
+      "binding": "LEADS_KV",
+      "id": "0bbc3f46ab52478b92821b94ab1a8080"
+    }
+  ],
   "routes": [
     {
       "pattern": "teleprompter.ripplestudio.tech",
