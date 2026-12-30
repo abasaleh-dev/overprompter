@@ -29,8 +29,8 @@ Look like you memorized it. Transparent teleprompter overlay, always-on-top wind
 - **Category:** Productivity → Workflow & Planning
 - **Language:** English (United States)
 
-### 4. Target SEO Keywords (naturally woven into the copy below)
-`transparent teleprompter`, `chrome teleprompter extension`, `remote job video introduction`, `2 minute intro video teleprompter`, `one-way video interview teleprompter`, `HireVue Willo Spark Hire interview helper`, `Loom camera only teleprompter`, `Upwork video proposal teleprompter`, `interview cue cards`, `voice activated teleprompter`, `webcam teleprompter`, `always on top teleprompter`, `teleprompter for Zoom Google Meet Teams OBS`, `online tutor intro video Preply iTalki`
+### 4. Target SEO Keywords & YouTube Tags
+`transparent teleprompter`, `chrome teleprompter extension`, `remote job video introduction`, `2 minute intro video teleprompter`, `2 minute self introduction video script`, `one-way video interview teleprompter`, `HireVue Willo Spark Hire interview helper`, `Loom camera only teleprompter`, `Upwork video proposal teleprompter`, `interview cue cards`, `STAR method cue cards for interviews`, `tell me about yourself script teleprompter`, `voice activated teleprompter`, `webcam teleprompter`, `read notes while looking at webcam`, `always on top teleprompter`, `teleprompter for Zoom Google Meet Teams OBS`, `online tutor intro video Preply iTalki`, `English job interview helper Chrome extension`, `non-native English interview teleprompter`, `how to not freeze in English job interview`, `English speaking confidence on Zoom calls`, `job interview script overlay for Google Meet`, `ESL remote job interview tips`, `speak fluent English on client calls`, `teleprompter for virtual assistants`, `Upwork video introduction for non-native speakers`, `English presentation teleprompter for developers`, `practice English job interview on camera`, `record and review interview practice`
 
 ### 5. Detailed Description (copy & paste into Chrome Web Store)
 
