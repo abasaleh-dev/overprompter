@@ -92,9 +92,10 @@ KEYBOARD SHORTCUTS
 • Alt+1…Alt+9 / ← → — Jump between Cue Cards (Pro)
 • Esc — Close drawer, playback modal, or hide overlay
 
-TRANSPARENT CAPTURE NOTE (GOOD TO KNOW)
+PRO TIP FOR SCRIPT-FREE RECORDINGS
 
-OverPrompter displays your script on your screen — it is not hidden from OS-level full-screen capture. To keep your script out of recordings, record camera-only (e.g. Loom Camera Only) or share/capture a single application window (such as your slide deck) rather than your entire screen.
+• Camera-Only Videos (Loom Camera Only, HireVue, Willo, Upwork, Preply): only your webcam is recorded, so your script stays 100% private on your screen.
+• Live Calls & Presentations (Zoom, Google Meet, Microsoft Teams): share a single application window (such as your slide deck) rather than your entire display so your teleprompter stays visible only to you. (Full-screen captures record everything on screen.)
 
 PRIVACY BY DESIGN
 
@@ -175,9 +176,10 @@ OverPrompter Pro — Lifetime License (Chrome & Edge Teleprompter)
 
 ---
 
-### Honest Note on Screen Recording
+### Pro Tip for Script-Free Recordings
 
-OverPrompter draws on your screen (Chrome extensions cannot hide windows from OS-level full-screen capture). To keep your script invisible in final videos, record **camera-only** (e.g. Loom Camera Only) or share/capture a **single window** (like your slide deck) instead of your entire screen.
+- **Camera-Only Intros** (Loom Camera Only, HireVue, Willo, Upwork, Preply): only your webcam is captured, so your script stays strictly on your screen.
+- **Live Calls & Demos** (Zoom, Google Meet, Teams): share a **single window** (like your slide deck) rather than your entire screen to keep your teleprompter private. *(Note: full-screen OS captures include all on-screen overlays.)*
 
 ### FAQ
 
