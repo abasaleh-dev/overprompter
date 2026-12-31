@@ -2,6 +2,12 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // 301 redirect legacy subdomain to primary branded domain
+    if (url.hostname === 'teleprompter.ripplestudio.tech') {
+      url.hostname = 'overprompter.ripplestudio.tech';
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (url.pathname === '/api/lead' && request.method === 'POST') {
       try {
         const body = await request.json();

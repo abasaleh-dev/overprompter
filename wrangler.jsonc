@@ -14,6 +14,10 @@
   ],
   "routes": [
     {
+      "pattern": "overprompter.ripplestudio.tech",
+      "custom_domain": true
+    },
+    {
       "pattern": "teleprompter.ripplestudio.tech",
       "custom_domain": true
     }

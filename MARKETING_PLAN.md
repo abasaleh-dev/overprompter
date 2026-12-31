@@ -1,6 +1,6 @@
 # OverPrompter — Digital Marketing & Organic Launch Plan
 
-A zero-ad-spend, high-intent launch playbook built around your **6 core buyer angles** (Remote Job Seekers, ESL Remote Pros, Sales Closers/Agencies, Camera-Shy Pros, Online Tutors on Preply/iTalki, Founders & Creators), your live site (`https://teleprompter.ripplestudio.tech/`), your SEO Guides (`/guides/`), and your ready-to-publish YouTube video suite (`tutorial/`).
+A zero-ad-spend, high-intent launch playbook built around your **6 core buyer angles** (Remote Job Seekers, ESL Remote Pros, Sales Closers/Agencies, Camera-Shy Pros, Online Tutors on Preply/iTalki, Founders & Creators), your live site (`https://overprompter.ripplestudio.tech/`), your SEO Guides (`/guides/`), and your ready-to-publish YouTube video suite (`tutorial/`).
 
 ---
 
@@ -13,7 +13,7 @@ A zero-ad-spend, high-intent launch playbook built around your **6 core buyer an
 | **Reddit** | `r/remotejobs`, `r/Upwork`, `r/OnlineESLTeaching`, `r/sales`, `r/SideProject`, `r/chrome` | Story-led "I built a free local tool" posts + GIF/short clip | Fast first 500–2,000 installs & early Pro buyers |
 | **LinkedIn** | Remote job seekers, ESL developers/VAs, agency founders | 35-second `09_free_practice_stage.mp4` or `07_pro_cue_cards.mp4` native video | High-trust shares & B2B Pro sales |
 | **Product Hunt** | Tech, founders, remote workers, indie makers | Launch with `OverPrompter_Full_Tour.mp4` + `$9.99` launch code (`LAUNCH`) | Launch-day spike + backlinks for domain SEO |
-| **Google Search Console** | All 6 angles via `/guides/` | Submit `https://teleprompter.ripplestudio.tech/sitemap.xml` | Long-term compounding organic + AIO traffic |
+| **Google Search Console** | All 6 angles via `/guides/` | Submit `https://overprompter.ripplestudio.tech/sitemap.xml` | Long-term compounding organic + AIO traffic |
 
 ---
 
@@ -33,7 +33,7 @@ A zero-ad-spend, high-intent launch playbook built around your **6 core buyer an
 > 2. **Use bullet-point Cue Cards instead of full paragraphs** for live interviews so you sound natural, not robotic.
 > 3. **Rehearse one take out loud before joining the call**—and if you're recording a Loom intro, pick **Camera Only** so your screen stays private.
 >
-> I built a free, 100% local Chrome extension (**OverPrompter**) specifically for this—it has a transparent overlay, Webcam-Snap, and an offline Practice Stage with no account required. Full step-by-step script guide here: `https://teleprompter.ripplestudio.tech/guides/2-minute-remote-job-intro-video`
+> I built a free, 100% local Chrome extension (**OverPrompter**) specifically for this—it has a transparent overlay, Webcam-Snap, and an offline Practice Stage with no account required. Full step-by-step script guide here: `https://overprompter.ripplestudio.tech/guides/2-minute-remote-job-intro-video`
 
 ---
 
@@ -50,7 +50,7 @@ A zero-ad-spend, high-intent launch playbook built around your **6 core buyer an
 
 1. **Main Video:** Upload `tutorial/OverPrompter_Full_Tour.mp4` (`3:33`, 1080p)
    - **Title:** `Free Transparent Teleprompter for Remote Job Interviews, Loom & Zoom (OverPrompter Tour)`
-   - **Description:** Paste `tutorial/youtube_chapters.txt` + links to `https://teleprompter.ripplestudio.tech/`, Chrome Web Store, and Gumroad Pro (`https://technojet.gumroad.com/l/OverPrompterPro`).
+   - **Description:** Paste `tutorial/youtube_chapters.txt` + links to `https://overprompter.ripplestudio.tech/`, Chrome Web Store, and Gumroad Pro (`https://technojet.gumroad.com/l/OverPrompterPro`).
    - **Tags:** Copy directly from `STORE_LISTING.md` Section 4.
 2. **YouTube Shorts / Reels / TikTok / LinkedIn Native Videos (Post 1 per day for 5 days):**
    - Day 1: `09_free_practice_stage.mp4` (*"Practice your remote job interview offline before opening Zoom"*)
@@ -66,7 +66,7 @@ A zero-ad-spend, high-intent launch playbook built around your **6 core buyer an
 - **Days 1–2 (Foundation):**
   - Submit `OverPrompter-v1.1.0-chrome-web-store.zip` + `store_assets/` to Chrome Web Store.
   - Publish Gumroad Pro product (`$14.99`, optional `$9.99` `LAUNCH` code for first 100 buyers).
-  - Verify `https://teleprompter.ripplestudio.tech/` in **Google Search Console** and submit `sitemap.xml`.
+  - Verify `https://overprompter.ripplestudio.tech/` in **Google Search Console** and submit `sitemap.xml`.
 - **Days 3–5 (Video & Social Seeding):**
   - Upload `OverPrompter_Full_Tour.mp4` to YouTube with chapters & ESL/remote-job tags.
   - Answer 5 high-intent **Quora** questions (linking to your `/guides/` articles).

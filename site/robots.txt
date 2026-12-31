@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://teleprompter.ripplestudio.tech/sitemap.xml
+Sitemap: https://overprompter.ripplestudio.tech/sitemap.xml

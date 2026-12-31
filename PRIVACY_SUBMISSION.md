@@ -56,5 +56,5 @@ Used exclusively to verify an optional user-entered OverPrompter Pro license key
 
 ## 5. Privacy Policy URL
 ```
-https://teleprompter.ripplestudio.tech/privacy
+https://overprompter.ripplestudio.tech/privacy
 ```
