@@ -48,7 +48,7 @@ WHO OVERPROMPTER IS BUILT FOR
 • Live Video Interviews — Keep up to 10 glanceable STAR stories, "Tell me about yourself" bullets, and questions for the interviewer one hotkey away (Alt+1–9).
 • Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling cue cards right on screen without paying monthly fees for a call-recording bot.
 • Camera-Shy Professionals — Eliminate awkward pauses and blanking out on camera. Rehearse privately in the built-in offline Practice Stage first.
-• Online Tutors, Founders & Video Creators — Nail 1-minute tutor intros, 2-minute investor updates, product demos, and detailed explainers with smooth pacing and fewer retakes.
+• Online Tutors, Founders, Vloggers & Podcasters — Nail 1-minute tutor intros, 2-minute investor updates, talking-head vlogs, podcast sponsor reads, and virtual presentations with smooth pacing and fewer retakes.
 
 THREE WAYS TO USE OVERPROMPTER
 
@@ -94,7 +94,8 @@ KEYBOARD SHORTCUTS
 PRO TIP FOR SCRIPT-FREE RECORDINGS
 
 • Camera-Only Videos: only your webcam is recorded, so your script stays 100% private on your screen.
-• Live Calls & Presentations: share a single application window (such as your slide deck) rather than your entire display so your teleprompter stays visible only to you. (Full-screen captures record everything on screen.)
+• Live Calls & Presentations: share a single application window (such as your slide deck) rather than your entire display so your teleprompter stays visible only to you.
+• Virtual Camera & Window Capture: combine a single-window slide capture with your webcam through a virtual camera tool so your floating teleprompter remains completely invisible to viewers.
 
 PRIVACY BY DESIGN
 
