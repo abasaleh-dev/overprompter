@@ -110,6 +110,73 @@
     }
     .faq-item[data-open="true"] .faq-content { grid-template-rows: 1fr; }
     .faq-item[data-open="true"] .faq-chevron { transform: rotate(180deg); }
+
+    /* $40K Agency-Grade Motion & Visual Polish */
+    @keyframes orbFloatA {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(32px, -22px, 0) scale(1.08); }
+    }
+    @keyframes orbFloatB {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(-28px, 24px, 0) scale(1.06); }
+    }
+    @keyframes gradFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    @keyframes btnSheen {
+      0% { transform: translateX(-120%) skewX(-18deg); }
+      35%, 100% { transform: translateX(260%) skewX(-18deg); }
+    }
+    .hero-orb-a {
+      animation: orbFloatA 12s ease-in-out infinite;
+    }
+    .hero-orb-b {
+      animation: orbFloatB 15s ease-in-out infinite;
+    }
+    .grad-text {
+      background: linear-gradient(120deg, #4F46E5 0%, #0EA5E9 45%, #7C3AED 75%, #4F46E5 100%);
+      background-size: 220% 220%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradFlow 7s ease infinite;
+    }
+    .btn-sheen {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-sheen::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 42%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
+      animation: btnSheen 4.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .lux-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .lux-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(79, 70, 229, 0.16), 0 8px 18px -8px rgba(15, 23, 42, 0.08);
+      border-color: rgba(99, 102, 241, 0.45);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-orb-a, .hero-orb-b, .grad-text, .btn-sheen::after { animation: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
   </style>
 </head>
 <body class="bg-white text-ink font-sans antialiased selection:bg-indigo-100 selection:text-indigo-900 overflow-x-hidden">
@@ -157,15 +224,19 @@
 
   <main>
     <!-- 2. HERO SECTION + INTERACTIVE LIVE DEMO -->
-    <section id="install" class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 bg-gradient-to-b from-surface to-white border-b border-borderc">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-light border border-indigo-200/80 text-brand text-xs sm:text-sm font-semibold mb-6">
-          <span class="w-2 h-2 rounded-full bg-live"></span>
+    <section id="install" class="relative overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24 bg-gradient-to-b from-surface to-white border-b border-borderc">
+      <!-- Ambient Floating Gradient Orbs -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-indigo-500/12 blur-3xl hero-orb-a" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute top-28 -right-24 w-[28rem] h-[28rem] rounded-full bg-sky-400/12 blur-3xl hero-orb-b" aria-hidden="true"></div>
+
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-light border border-indigo-200/80 text-brand text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-live animate-pulse"></span>
           Chrome &amp; Edge Extension &middot; Works with Zoom, Meet, Loom, OBS, Preply &amp; Upwork
         </div>
 
-        <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-ink leading-[1.12] max-w-4xl mx-auto">
-          Stop freezing on camera. Look like you memorized it—in one take.
+        <h1 class="text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-ink leading-[1.1] max-w-4xl mx-auto">
+          Stop freezing on camera. <span class="grad-text">Look like you memorized it</span>—in one take.
         </h1>
 
         <p class="mt-5 text-base sm:text-lg text-muted max-w-2xl mx-auto leading-relaxed">
@@ -174,7 +245,7 @@
 
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
           <button type="button" data-open-lead="hero"
-             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-md shadow-indigo-500/20 transition-all active:scale-[0.98]">
+             class="btn-sheen w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-lg shadow-indigo-500/25 transition-all hover:-translate-y-0.5 active:scale-[0.98]">
             Get Free Chrome Extension (In Review)
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -182,14 +253,18 @@
             </svg>
           </button>
           <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener"
-             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-surface text-ink font-semibold text-base border border-borderc shadow-sm transition-all active:scale-[0.98]">
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-surface text-ink font-semibold text-base border border-borderc shadow-sm transition-all hover:-translate-y-0.5 active:scale-[0.98]">
             Buy Pro on Gumroad ($14.99 One-Time)
           </a>
         </div>
 
-        <p class="mt-4 text-xs sm:text-sm text-muted font-medium">
-          Works in 30 seconds &middot; No account or subscription &middot; 100% local &amp; private
-        </p>
+        <!-- Subtle Trust Metrics Bar -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-muted font-medium">
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-live"></span>100% Local &amp; Private</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span>6 Ready-to-Use Templates</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>3 Offline Practice Scenes</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-violet-500"></span>Zero Subscriptions</span>
+        </div>
 
         <!-- INTERACTIVE HERO TELEPROMPTER PREVIEW -->
         <div class="mt-12 sm:mt-14 max-w-4xl mx-auto text-left">
@@ -948,6 +1023,29 @@
         if (e.key.toLowerCase() === 'r' && !e.metaKey && !e.ctrlKey && !e.altKey) triggerRetake();
       });
       updatePacerAndHighlight();
+
+      // --- Scroll-Triggered Staggered Reveal Animations + Card Polish ---
+      const revealTargets = document.querySelectorAll('section h2, section h3, #tour .rounded-2xl, #who-its-for .rounded-2xl, #features .rounded-2xl, #pricing .rounded-2xl, .faq-item');
+      revealTargets.forEach((el, idx) => {
+        el.classList.add('reveal');
+        if (el.matches('#who-its-for .rounded-2xl, #features .rounded-2xl, #pricing .rounded-2xl')) {
+          el.classList.add('lux-card');
+          el.style.transitionDelay = ((idx % 3) * 70) + 'ms';
+        }
+      });
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+        revealTargets.forEach((el) => io.observe(el));
+      } else {
+        revealTargets.forEach((el) => el.classList.add('is-visible'));
+      }
 
       // --- FAQ Accordion ---
       const faqItems = document.querySelectorAll('.faq-item');
