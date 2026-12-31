@@ -32,7 +32,7 @@ Look like you memorized it. Transparent teleprompter overlay, always-on-top wind
 ### 4. Target SEO Keywords & YouTube Tags
 `transparent teleprompter`, `chrome teleprompter extension`, `remote job video introduction`, `2 minute intro video teleprompter`, `2 minute self introduction video script`, `one-way video interview teleprompter`, `HireVue Willo Spark Hire interview helper`, `Loom camera only teleprompter`, `Upwork video proposal teleprompter`, `interview cue cards`, `STAR method cue cards for interviews`, `tell me about yourself script teleprompter`, `voice activated teleprompter`, `webcam teleprompter`, `read notes while looking at webcam`, `always on top teleprompter`, `teleprompter for Zoom Google Meet Teams OBS`, `online tutor intro video Preply iTalki`, `English job interview helper Chrome extension`, `non-native English interview teleprompter`, `how to not freeze in English job interview`, `English speaking confidence on Zoom calls`, `job interview script overlay for Google Meet`, `ESL remote job interview tips`, `speak fluent English on client calls`, `teleprompter for virtual assistants`, `Upwork video introduction for non-native speakers`, `English presentation teleprompter for developers`, `practice English job interview on camera`, `record and review interview practice`
 
-### 5. Detailed Description (copy & paste into Chrome Web Store)
+### 5. Detailed Description (Chrome Web Store Policy-Safe — No Brand Keyword Lists)
 
 ```
 Stop freezing when the red light turns on. Look like you memorized it — in one take.
@@ -43,19 +43,18 @@ No accounts. No subscriptions. 100% local and private.
 
 WHO OVERPROMPTER IS BUILT FOR
 
-• Remote Job Seekers & Video Applications — Asked to send a 2-minute intro video on Loom, Upwork, LinkedIn, or a one-way interview (HireVue, Willo, Spark Hire)? Snap your script right under your webcam, keep natural eye contact, and nail your remote job application in one take.
-• Non-Native English Speakers (ESL Remote Pros) — Sound fluent, crisp, and confident on US/UK remote interviews and client calls without searching for the right word under pressure.
-• Live Job Interviews (Zoom, Google Meet, Microsoft Teams) — Keep up to 10 glanceable STAR stories, "Tell me about yourself" bullets, and questions for the interviewer one hotkey away (Alt+1–9).
-• Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling Cue Cards ("Too expensive", "Need to think", "Competitor X") on screen without paying $99/mo for an AI call bot.
-• Camera-Shy & Introverted Professionals — Eliminate awkward pauses and blanking out when the red recording light turns on. Rehearse privately in the built-in offline Practice Stage first.
-• Online Tutors & Coaches (Preply, iTalki, Cambly) — Nail your 1-minute or 2-minute tutor intro video with exact pacing so you rank higher and book more students.
-• Startup Founders, Podcast Guests & Solo Video Creators — Deliver tight 2-minute investor updates, product demos, and fact-heavy YouTube explainers smoothly without hours of jump-cut editing.
+• Remote Job Seekers & Video Applications — Asked to send a 2-minute intro video or complete a one-way video interview? Snap your script right under your webcam, keep natural eye contact, and finish your application in one take.
+• Non-Native English Speakers (ESL Remote Pros) — Sound fluent, crisp, and confident on remote interviews and client calls without searching for the right phrasing under pressure.
+• Live Video Interviews — Keep up to 10 glanceable STAR stories, "Tell me about yourself" bullets, and questions for the interviewer one hotkey away (Alt+1–9).
+• Sales Reps, Closers & Agency Owners — Keep live pricing and objection-handling cue cards right on screen without paying monthly fees for a call-recording bot.
+• Camera-Shy Professionals — Eliminate awkward pauses and blanking out on camera. Rehearse privately in the built-in offline Practice Stage first.
+• Online Tutors, Founders & Video Creators — Nail 1-minute tutor intros, 2-minute investor updates, product demos, and detailed explainers with smooth pacing and fewer retakes.
 
 THREE WAYS TO USE OVERPROMPTER
 
-1. Transparent Page Overlay (Alt+Shift+L) — Truly see-through (0–100% opacity) over any website, slides, or browser call. Drag to position, resize from the corner, and keep clicking underneath.
-2. Always-On-Top Floating Window (Alt+Shift+O → Studio) — Powered by Chrome Document Picture-in-Picture (Chrome/Edge 116+). Floats cleanly above Zoom, Google Meet, Microsoft Teams, Loom, OBS, Riverside, PowerPoint, or Figma.
-3. Built-In Practice Stage (Playground) — Rehearse completely offline before opening any recorder or joining a real call. Switch between Presentation Deck, Live Interview, and Intro Practice scenes, with an optional local Camera Mirror to dial in your eye contact.
+1. Transparent Page Overlay (Alt+Shift+L) — Truly see-through (0–100% opacity) over any website, slide deck, or browser call. Drag to position, resize from the corner, and keep clicking underneath.
+2. Always-On-Top Floating Window (Alt+Shift+O → Studio) — Powered by Chrome Document Picture-in-Picture (Chrome 116+). Floats cleanly above any desktop video call, slide deck, or screen recorder.
+3. Built-In Practice Stage (Playground) — Rehearse completely offline before opening any recorder or joining a real call. Switch between Presentation Deck, Live Interview, and Intro Practice scenes, with an optional local Camera Mirror to check your eye contact.
 
 FREE FEATURES (INCLUDED FOR EVERYONE)
 
@@ -64,20 +63,20 @@ FREE FEATURES (INCLUDED FOR EVERYONE)
 • Webcam-Snap preset — 1 click locks a high-contrast strip right under your webcam lens
 • One-Key Retake (R) — jump straight to the top with a clean 3-2-1 countdown
 • 2 Free Starter Templates — 2-Minute Job Application Intro & 60-Second Product Demo
-• Comfortable 25px default typography (adjustable 20–96px), speed (60–320 WPM), background opacity (0–100%), read-line guide, horizontal/vertical mirror modes, and auto-hiding controls
+• Comfortable 25px default text size (adjustable 20–96px), speed (60–320 WPM), background opacity (0–100%), read-line guide, horizontal/vertical mirror modes, and auto-hiding controls
 • Live word count and estimated read time
 
-OVERPROMPTER PRO ($14.99 ONE-TIME — LIFETIME LICENSE, NO SUBSCRIPTION)
+OVERPROMPTER PRO ($14.99 ONE-TIME — LIFETIME LICENSE)
 
 Unlock Pro inside the extension with a Gumroad license key (valid on up to 3 browsers):
 
-• Practice Stage Record & Instant Playback — Record your camera + voice locally while reading, watch and listen back immediately in the Take Playback modal, and download .webm takes (100% in-browser memory — nothing uploaded).
+• Practice Stage Record & Instant Playback — Record your camera and voice locally while reading, watch and listen back immediately in the Take Playback modal, and download .webm takes (100% in-browser memory — nothing uploaded).
 • Local Voice-Pause Smart Scrolling — Scrolls only while you speak, pauses automatically when you breathe or ad-lib, and resumes the instant you talk again. All audio loudness analysis runs locally in memory.
-• Interview Cue Cards Mode — Up to 10 glanceable Q&A or sales-objection cards (6 interview starters pre-loaded). Jump instantly with pill tabs or Alt+1 through Alt+9.
+• Interview Cue Cards Mode — Up to 10 glanceable Q&A or objection-handling cards (6 interview starters pre-loaded). Jump instantly with pill tabs or Alt+1 through Alt+9.
 • Target-Time Auto-Pacer — Pick 1:00, 2:00, 3:00, or any custom duration. OverPrompter sets the exact WPM automatically and shows a live green → yellow → red pacing bar.
 • 1-Click [VARIABLE] Filler — Automatically detects every [BRACKETED PLACEHOLDER] in your script and swaps in client names, company details, and numbers in one click.
 • Unlimited Saved Scripts — Save, search, and switch between unlimited named scripts.
-• 4 Additional Pro Starter Templates — Upwork / Freelance Proposal Pitch, Founder / Freelancer Profile Intro, Personalized Sales / Agency Pitch, and YouTube / Course Video Hook & Outline.
+• 4 Additional Pro Starter Templates — Freelance Proposal Pitch, Founder Profile Intro, Personalized Sales Pitch, and Video Tutorial Hook & Outline.
 
 KEYBOARD SHORTCUTS
 
@@ -94,8 +93,8 @@ KEYBOARD SHORTCUTS
 
 PRO TIP FOR SCRIPT-FREE RECORDINGS
 
-• Camera-Only Videos (Loom Camera Only, HireVue, Willo, Upwork, Preply): only your webcam is recorded, so your script stays 100% private on your screen.
-• Live Calls & Presentations (Zoom, Google Meet, Microsoft Teams): share a single application window (such as your slide deck) rather than your entire display so your teleprompter stays visible only to you. (Full-screen captures record everything on screen.)
+• Camera-Only Videos: only your webcam is recorded, so your script stays 100% private on your screen.
+• Live Calls & Presentations: share a single application window (such as your slide deck) rather than your entire display so your teleprompter stays visible only to you. (Full-screen captures record everything on screen.)
 
 PRIVACY BY DESIGN
 
