@@ -78,3 +78,14 @@ A zero-ad-spend, high-intent launch playbook built around your **6 core buyer an
 - **Days 11–14 (Compounding SEO & Reviews):**
   - Ask early users/buyers for honest Chrome Web Store reviews (first 10 five-star reviews dramatically boost CWS search rank).
   - Publish 2 more `/guides/` articles based on Search Console queries (e.g., *"HireVue & Willo One-Way Interview Tips"* and *"How to Record Camera-Only Loom Videos Without Looking Away"*).
+
+---
+
+## 6. Expanded Creator & Presenter Niches (Vlogging, Podcasts & Presentations)
+
+| Niche | Exact Pain Point | Hero OverPrompter Workflow |
+| --- | --- | --- |
+| **Vloggers & Talking-Head Creators** | Forgetting lines mid-take, awkward jump-cuts every 5 seconds, or paying for bulky hardware prompters. | **Webcam-Snap** + **Local Voice-Pause** + **Mirror ↔** (for beam-splitter rigs) + **One-Key Retake (`R`)**. |
+| **Podcast Hosts & Guests** (Video Podcasts) | Hosts fumbling sponsor reads/guest bios; guests looking down at notes and forgetting key stats or their closing CTA. | **Interview Cue Cards (`Alt+1`–`Alt+9`)** for guest bios, sponsor reads, and talking points + **Always-On-Top Window**. |
+| **Remote Presenters, Course Creators & Webinars** | Reading speaker notes on a second screen during virtual keynotes, thesis defenses, or Udemy/Teachable lessons. | **Transparent Page Overlay** over slides (single-window share) + **Target-Time Auto-Pacer** + **Unlimited Saved Scripts**. |
+| **Client Advisors & Customer Success** | Recording personalized 60-second client updates (real estate, finance, SaaS onboarding) without stumbling. | **1-Click `[VARIABLE]` Filler** + **Practice Stage Record & Instant Playback**. |
