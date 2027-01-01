@@ -12,3 +12,4 @@ site/media/*.mp4
 Thumbs.db
 *.log
 *.zip
+.wrangler/
