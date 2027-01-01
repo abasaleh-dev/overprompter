@@ -243,18 +243,23 @@
           OverPrompter floats a crystal-clear transparent teleprompter right under your webcam, gives you instant <strong>Interview &amp; Sales Cue Cards</strong>, and includes an offline <strong>Practice Stage</strong> so you rehearse and nail every call, pitch, or intro video.
         </p>
 
-        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
           <button type="button" data-open-lead="hero"
              class="btn-sheen w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand hover:bg-brand-hover text-white font-semibold text-base shadow-lg shadow-indigo-500/25 transition-all hover:-translate-y-0.5 active:scale-[0.98]">
-            Get Free Chrome Extension (In Review)
+            Get Free Chrome Extension
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
           </button>
+          <button type="button" id="openAdModalBtn"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-ink hover:bg-slate-800 text-white font-semibold text-base shadow-md transition-all hover:-translate-y-0.5 active:scale-[0.98]">
+            <svg class="w-4 h-4 text-sky-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            See How It Works (35s)
+          </button>
           <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener"
-             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-surface text-ink font-semibold text-base border border-borderc shadow-sm transition-all hover:-translate-y-0.5 active:scale-[0.98]">
-            Buy Pro on Gumroad ($14.99 One-Time)
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white hover:bg-surface text-ink font-semibold text-base border border-borderc shadow-sm transition-all hover:-translate-y-0.5 active:scale-[0.98]">
+            Buy Pro ($14.99 Once)
           </a>
         </div>
 
@@ -394,8 +399,16 @@
 
         <!-- Video Switcher Tabs -->
         <div class="mt-8 flex flex-wrap justify-center gap-2" id="video-tabs">
-          <button type="button" data-src="media/overprompter-tour.mp4" data-poster="media/tour-poster.jpg" data-caption="Full Product Tour (3:33) — Every Free &amp; Pro feature explained"
+          <button type="button" data-src="media/ad-remote-interview.mp4" data-poster="media/ad-interview-poster.jpg" data-caption="Story Ad — Alex nails his remote job interview in one take with Practice Stage &amp; Cue Cards"
                   class="video-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand text-white shadow-sm transition-colors">
+            Remote Interview Story (33s)
+          </button>
+          <button type="button" data-src="media/ad-jessica-vlogger.mp4" data-poster="media/ad-jessica-poster.jpg" data-caption="Story Ad — Jessica overcomes camera freeze &amp; films natural vlogs with Webcam-Snap &amp; Voice-Pause"
+                  class="video-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-ink border border-borderc hover:bg-slate-100 transition-colors">
+            Vlogger Story (38s)
+          </button>
+          <button type="button" data-src="media/overprompter-tour.mp4" data-poster="media/tour-poster.jpg" data-caption="Full Product Tour (3:33) — Every Free &amp; Pro feature explained"
+                  class="video-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surface text-ink border border-borderc hover:bg-slate-100 transition-colors">
             Full Product Tour (3:33)
           </button>
           <button type="button" data-src="media/practice-stage.mp4" data-poster="media/practice-poster.jpg" data-caption="FREE — Built-In Offline Practice Stage (Presentation Deck, Live Interview &amp; Camera Mirror)"
@@ -417,11 +430,11 @@
         </div>
 
         <div class="mt-6 rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 shadow-2xl shadow-slate-900/15">
-          <video id="tour-video" class="w-full aspect-video bg-black" controls playsinline preload="metadata" poster="media/tour-poster.jpg">
-            <source src="media/overprompter-tour.mp4" type="video/mp4" />
+          <video id="tour-video" class="w-full aspect-video bg-black" controls playsinline preload="metadata" poster="media/ad-interview-poster.jpg">
+            <source src="media/ad-remote-interview.mp4" type="video/mp4" />
           </video>
           <div class="px-5 py-3 bg-slate-900 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-300">
-            <span id="tour-caption" class="font-medium">Full Product Tour (3:33) — Every Free &amp; Pro feature explained</span>
+            <span id="tour-caption" class="font-medium">Story Ad — Alex nails his remote job interview in one take with Practice Stage &amp; Cue Cards</span>
             <span class="text-slate-400">100% real extension footage &middot; English narration</span>
           </div>
         </div>
@@ -783,6 +796,34 @@
     </div>
   </footer>
 
+  <!-- SEE HOW IT WORKS AD VIDEO MODAL -->
+  <div id="adModal" class="hidden fixed inset-0 z-[105] bg-slate-950/85 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="adModalTitle">
+    <div class="relative w-full max-w-4xl rounded-2xl bg-slate-900 border border-slate-700 shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span id="adModalTitle" class="text-sm font-bold text-white">See How OverPrompter Works</span>
+          <div class="flex items-center gap-1.5 ml-2">
+            <button type="button" data-ad-src="media/ad-remote-interview.mp4" data-ad-poster="media/ad-interview-poster.jpg"
+                    class="ad-modal-tab px-3 py-1 rounded-lg text-xs font-semibold bg-brand text-white">Remote Job Interview (33s)</button>
+            <button type="button" data-ad-src="media/ad-jessica-vlogger.mp4" data-ad-poster="media/ad-jessica-poster.jpg"
+                    class="ad-modal-tab px-3 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white">Vlogger Story (38s)</button>
+          </div>
+        </div>
+        <button type="button" id="adCloseBtn" aria-label="Close video" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold flex items-center justify-center">&times;</button>
+      </div>
+      <video id="adModalVideo" class="w-full aspect-video bg-black" controls playsinline preload="metadata" poster="media/ad-interview-poster.jpg">
+        <source src="media/ad-remote-interview.mp4" type="video/mp4" />
+      </video>
+      <div class="px-5 py-3 bg-slate-950 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <span class="text-xs text-slate-400">Free on Chrome &middot; Pro lifetime unlock $14.99 one-time</span>
+        <div class="flex items-center gap-2">
+          <button type="button" id="adModalGetFree" class="px-4 py-2 rounded-xl bg-brand hover:bg-brand-hover text-white text-xs font-semibold">Get Free Extension</button>
+          <a href="https://technojet.gumroad.com/l/OverPrompterPro" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold border border-slate-700">Buy Pro ($14.99)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- EARLY-ACCESS LEAD CAPTURE MODAL (CHROME WEB STORE IN REVIEW) -->
   <div id="leadModal" class="hidden fixed inset-0 z-[100] bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle">
     <div class="relative w-full max-w-md rounded-2xl bg-white border border-borderc shadow-2xl p-6 sm:p-7 text-left">
@@ -1082,7 +1123,48 @@
       });
       if (leadCloseBtn) leadCloseBtn.addEventListener('click', closeLeadModal);
       if (leadModal) leadModal.addEventListener('click', (e) => { if (e.target === leadModal) closeLeadModal(); });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && leadModal && !leadModal.classList.contains('hidden')) closeLeadModal(); });
+
+      // --- See How It Works Ad Video Modal ---
+      const adModal = document.getElementById('adModal');
+      const openAdModalBtn = document.getElementById('openAdModalBtn');
+      const adCloseBtn = document.getElementById('adCloseBtn');
+      const adModalVideo = document.getElementById('adModalVideo');
+      const adModalTabs = Array.from(document.querySelectorAll('.ad-modal-tab'));
+      const adModalGetFree = document.getElementById('adModalGetFree');
+
+      function openAdModal() {
+        adModal.classList.remove('hidden');
+        adModal.classList.add('flex');
+        adModalVideo.play().catch(() => {});
+      }
+      function closeAdModal() {
+        adModalVideo.pause();
+        adModal.classList.add('hidden');
+        adModal.classList.remove('flex');
+      }
+      if (openAdModalBtn) openAdModalBtn.addEventListener('click', openAdModal);
+      if (adCloseBtn) adCloseBtn.addEventListener('click', closeAdModal);
+      if (adModal) adModal.addEventListener('click', (e) => { if (e.target === adModal) closeAdModal(); });
+      if (adModalGetFree) adModalGetFree.addEventListener('click', () => { closeAdModal(); openLeadModal('ad-modal'); });
+      adModalTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          adModalTabs.forEach((b) => { b.classList.remove('bg-brand', 'text-white'); b.classList.add('bg-slate-800', 'text-slate-300'); });
+          btn.classList.remove('bg-slate-800', 'text-slate-300');
+          btn.classList.add('bg-brand', 'text-white');
+          adModalVideo.pause();
+          adModalVideo.poster = btn.getAttribute('data-ad-poster');
+          adModalVideo.src = btn.getAttribute('data-ad-src');
+          adModalVideo.load();
+          adModalVideo.play().catch(() => {});
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (adModal && !adModal.classList.contains('hidden')) closeAdModal();
+          if (leadModal && !leadModal.classList.contains('hidden')) closeLeadModal();
+        }
+      });
 
       if (leadForm) {
         leadForm.addEventListener('submit', async (e) => {
