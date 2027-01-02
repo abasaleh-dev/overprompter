@@ -19,13 +19,15 @@ Featured Tool: OverPrompter — Transparent Teleprompter for Chrome
 Speak naturally on camera without freezing or memorizing scripts. Built for remote job interviews, 2-minute intro videos, vlogging, podcasts, online courses, and client calls.
 
 Explore Ripple Studio: https://ripplestudio.tech
-Try OverPrompter Free: https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
+OverPrompter Website & Guides: https://overprompter.ripplestudio.tech/
 Get OverPrompter Pro ($14.99 Lifetime): https://technojet.gumroad.com/l/OverPrompterPro
 ```
 
 **Channel Profile Links (Link Title → URL):**
 - `Ripple Studio` → `https://ripplestudio.tech`
-- `OverPrompter — Free Teleprompter` → `https://overprompter.ripplestudio.tech/`
+- `Install OverPrompter (Chrome Web Store)` → `https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc`
+- `OverPrompter Website` → `https://overprompter.ripplestudio.tech/`
 - `Get OverPrompter Pro (Gumroad)` → `https://technojet.gumroad.com/l/OverPrompterPro`
 
 **Channel Keywords (`Settings → Channel → Basic info`):**
@@ -48,7 +50,8 @@ Stop Freezing on Camera While Vlogging! Free Chrome Teleprompter (OverPrompter)
 ```
 Launching a vlog or YouTube channel and freezing the second the red light turns on? Meet OverPrompter — a 100% local, transparent Chrome teleprompter that snaps right under your webcam lens so you deliver natural, one-take videos with zero sticky notes.
 
-Try OverPrompter Free (Chrome & Edge): https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
+Website & Live Demo: https://overprompter.ripplestudio.tech/
 Get OverPrompter Pro by Ripple Studio ($14.99 Lifetime): https://technojet.gumroad.com/l/OverPrompterPro
 More Tools by Ripple Studio: https://ripplestudio.tech
 
@@ -78,7 +81,7 @@ Nail Your 2-Minute Remote Job Intro & Interview in 1 Take | Free Chrome Teleprom
 ```
 Practiced 10 times for a 2-minute Loom intro video or remote job screening (HireVue, Willo, Zoom) and still freezing on camera? OverPrompter lets you rehearse privately in an offline Practice Stage, lock your exact 2:00 pace, and jump to STAR stories with Alt+1–9.
 
-Try OverPrompter Free: https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
 Get OverPrompter Pro by Ripple Studio ($14.99 Lifetime): https://technojet.gumroad.com/l/OverPrompterPro
 2-Minute Remote Job Intro Script Guide: https://overprompter.ripplestudio.tech/guides/2-minute-remote-job-intro-video
 More Tools by Ripple Studio: https://ripplestudio.tech
@@ -109,7 +112,7 @@ Sound Fluent & Confident on US/UK Video Calls (For Non-Native English Pros) | Ov
 ```
 You know your craft inside out — don't let searching for the right English phrase hold you back on US/UK interviews or client calls. OverPrompter keeps crisp, glanceable Cue Cards right under your webcam and uses Local Voice-Pause so your script follows your natural speaking rhythm. 100% local and private.
 
-Try OverPrompter Free: https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
 Get OverPrompter Pro by Ripple Studio ($14.99 Lifetime): https://technojet.gumroad.com/l/OverPrompterPro
 ESL Interview Confidence Playbook: https://overprompter.ripplestudio.tech/guides/english-interview-confidence-esl-remote-pros
 More Tools by Ripple Studio: https://ripplestudio.tech
@@ -135,7 +138,7 @@ Record Your Online Course in Half the Time — Zero Retakes & Zero Headaches | O
 ```
 Filming a 30-lesson course shouldn't give you a headache. Organize every lesson in Unlimited Saved Scripts, lock exact module durations with Target-Time Auto-Pacer, and let Local Voice-Pause scroll smoothly at your natural teaching pace — right inside Chrome.
 
-Try OverPrompter Free: https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
 Get OverPrompter Pro by Ripple Studio ($14.99 Lifetime): https://technojet.gumroad.com/l/OverPrompterPro
 Vlogging, Courses & Presentations Guide: https://overprompter.ripplestudio.tech/guides/vlogging-podcasting-presentations-teleprompter
 More Tools by Ripple Studio: https://ripplestudio.tech
@@ -160,7 +163,8 @@ OverPrompter Full Walkthrough — Free Transparent Teleprompter, Cue Cards, Voic
 **Description:**
 Paste [`tutorial/youtube_chapters.txt`](../tutorial/youtube_chapters.txt) plus:
 ```
-Try OverPrompter Free: https://overprompter.ripplestudio.tech/
+Install OverPrompter Free (Chrome Web Store): https://chromewebstore.google.com/detail/overprompter-%E2%80%94-transparen/hodhifchdocenlbmjkilepoepbhjalpc
+Website & Guides: https://overprompter.ripplestudio.tech/
 Get OverPrompter Pro by Ripple Studio ($14.99 Lifetime, Up to 3 Browsers): https://technojet.gumroad.com/l/OverPrompterPro
 More Tools by Ripple Studio: https://ripplestudio.tech
 ```
